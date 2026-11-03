@@ -647,8 +647,8 @@
     <DetailView Id="ARDownpaymentCancel_DetailView">
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" Direction="Horizontal" RelativeSize="34.552845528455286">
-            <LayoutGroup Id="ARDownpaymentCancel_col1" ShowCaption="False" Index="0" RelativeSize="49.69097651421508" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Direction="Horizontal" RelativeSize="31.25">
+            <LayoutGroup Id="ARDownpaymentCancel_col1" ShowCaption="False" Index="0" RelativeSize="49.633251833740829" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="Customer" ViewItem="Customer" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -656,7 +656,7 @@
               <LayoutItem Id="PostingDate" ViewItem="PostingDate" Index="4" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="ContactPerson" ViewItem="ContactPerson" Index="5" RelativeSize="18.823529411764707" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="ARDownpaymentCancel_col2" ShowCaption="False" Index="1" RelativeSize="50.30902348578492" IsNewNode="True">
+            <LayoutGroup Id="ARDownpaymentCancel_col2" ShowCaption="False" Index="1" RelativeSize="50.366748166259171" IsNewNode="True">
               <LayoutItem Id="Status" ViewItem="Status" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="SAPDocNum" ViewItem="SAPDocNum" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -665,7 +665,7 @@
             </LayoutGroup>
             <LayoutGroup Id="ARDownpaymentCancel" Removed="True" />
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="65.447154471544721">
+          <TabbedGroup Id="Tabs" RelativeSize="62.5">
             <LayoutGroup Id="ARDownpaymentCancelDetails" RelativeSize="100">
               <LayoutItem Id="ARDownpaymentCancelDetails" RelativeSize="100" />
             </LayoutGroup>
@@ -682,6 +682,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Autob114baa1-9b64-4716-8e17-fa4f574884fd" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="49.266503667481665" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="25.061124694376527" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="25.672371638141808" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -710,13 +715,15 @@
         <PropertyEditor Id="Sap" PropertyName="Sap" IsNewNode="True" />
         <PropertyEditor Id="SAPDocNum" PropertyName="SAPDocNum" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="34.552845528455286" IsNewNode="True">
-            <LayoutGroup Id="ARDownpaymentCancel_col1" ShowCaption="False" Index="0" RelativeSize="49.69097651421508" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="31.25" IsNewNode="True">
+            <LayoutGroup Id="ARDownpaymentCancel_col1" ShowCaption="False" Index="0" RelativeSize="49.633251833740829" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="Customer" ViewItem="Customer" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -724,7 +731,7 @@
               <LayoutItem Id="PostingDate" ViewItem="PostingDate" Index="4" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="ContactPerson" ViewItem="ContactPerson" Index="5" RelativeSize="18.823529411764707" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="ARDownpaymentCancel_col2" ShowCaption="False" Index="1" RelativeSize="50.30902348578492" IsNewNode="True">
+            <LayoutGroup Id="ARDownpaymentCancel_col2" ShowCaption="False" Index="1" RelativeSize="50.366748166259171" IsNewNode="True">
               <LayoutItem Id="Status" ViewItem="Status" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="SAPDocNum" ViewItem="SAPDocNum" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -732,7 +739,7 @@
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="4" RelativeSize="34.117647058823529" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="65.447154471544721" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="62.5" IsNewNode="True">
             <LayoutGroup Id="ARDownpaymentCancelDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="ARDownpaymentCancelDetails" ViewItem="ARDownpaymentCancelDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
@@ -749,6 +756,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto7d066b31-10a6-448c-9bec-2d46cbaffba6" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="49.266503667481665" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="25.061124694376527" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="25.672371638141808" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -4005,8 +4017,8 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" Direction="Horizontal" RelativeSize="39.837398373983739">
-            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.768850432632881" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Direction="Horizontal" RelativeSize="36.029411764705884">
+            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.665036674816626" IsNewNode="True">
               <LayoutItem Id="Supplier" ViewItem="Supplier" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="SupplierName" ViewItem="SupplierName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Requestor" ViewItem="Requestor" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4015,8 +4027,8 @@
               <LayoutItem Id="Reference" ViewItem="Reference" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.231149567367119" Direction="Horizontal" Caption="PurchaseReturnRequests_col2" IsNewNode="True">
-              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.514038876889842" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.334963325183374" Direction="Horizontal" Caption="PurchaseReturnRequests_col2" IsNewNode="True">
+              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.840085287846478" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4025,11 +4037,11 @@
                 <LayoutItem Id="Series" ViewItem="Series" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="GRPOCorrection" ViewItem="GRPOCorrection" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.485961123110151" IsNewNode="True" />
+              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.159914712153519" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="PurchaseReturnRequests" Removed="True" />
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="60.162601626016261">
+          <TabbedGroup Id="Tabs" RelativeSize="57.720588235294116">
             <LayoutGroup Id="PurchaseReturnRequestDetails" RelativeSize="100" Caption="Content">
               <LayoutItem Id="PurchaseReturnRequestDetails" RelativeSize="100" />
             </LayoutGroup>
@@ -4046,6 +4058,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto82b58a42-bde0-488c-82a2-d86f311ef957" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="59.046454767726161" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="20.171149144254279" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="20.78239608801956" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -4082,14 +4099,16 @@
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
         <PropertyEditor Id="Supplier" PropertyName="Supplier" IsNewNode="True" />
         <PropertyEditor Id="SupplierName" PropertyName="SupplierName" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="39.837398373983739" IsNewNode="True">
-            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.768850432632881" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="36.029411764705884" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.665036674816626" IsNewNode="True">
               <LayoutItem Id="Supplier" ViewItem="Supplier" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="SupplierName" ViewItem="SupplierName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Requestor" ViewItem="Requestor" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4098,8 +4117,8 @@
               <LayoutItem Id="Reference" ViewItem="Reference" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.231149567367119" Direction="Horizontal" IsNewNode="True">
-              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.514038876889842" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.334963325183374" Direction="Horizontal" IsNewNode="True">
+              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.840085287846478" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4108,10 +4127,10 @@
                 <LayoutItem Id="Series" ViewItem="Series" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="GRPOCorrection" ViewItem="GRPOCorrection" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.485961123110151" IsNewNode="True" />
+              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.159914712153519" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="60.162601626016261" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="57.720588235294116" IsNewNode="True">
             <LayoutGroup Id="PurchaseReturnRequestDetails" Index="0" ShowCaption="True" RelativeSize="100" Caption="Content" IsNewNode="True">
               <LayoutItem Id="PurchaseReturnRequestDetails" ViewItem="PurchaseReturnRequestDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
@@ -4128,6 +4147,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto2a8ff098-ec23-4966-9096-bd715ea3f67e" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="59.046454767726161" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="20.171149144254279" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="20.78239608801956" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -4164,14 +4188,16 @@
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
         <PropertyEditor Id="Supplier" PropertyName="Supplier" IsNewNode="True" />
         <PropertyEditor Id="SupplierName" PropertyName="SupplierName" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="39.837398373983739" IsNewNode="True">
-            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.768850432632881" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="36.029411764705884" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="42.665036674816626" IsNewNode="True">
               <LayoutItem Id="Supplier" ViewItem="Supplier" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="SupplierName" ViewItem="SupplierName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Requestor" ViewItem="Requestor" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4180,8 +4206,8 @@
               <LayoutItem Id="Reference" ViewItem="Reference" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.231149567367119" Direction="Horizontal" IsNewNode="True">
-              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.514038876889842" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="57.334963325183374" Direction="Horizontal" IsNewNode="True">
+              <LayoutGroup Id="Auto59a75480-b36f-4410-9e56-a74bb638b5ac" ShowCaption="False" Caption="Auto59a75480-b36f-4410-9e56-a74bb638b5ac(10)" Index="0" RelativeSize="74.840085287846478" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -4190,10 +4216,10 @@
                 <LayoutItem Id="Series" ViewItem="Series" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="GRPOCorrection" ViewItem="GRPOCorrection" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.485961123110151" IsNewNode="True" />
+              <LayoutItem Id="PRR Inquiry Item" ViewItem="PRR Inquiry Item" Index="1" RelativeSize="25.159914712153519" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="60.162601626016261" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="57.720588235294116" IsNewNode="True">
             <LayoutGroup Id="PurchaseReturnRequestDetails" Index="0" ShowCaption="True" RelativeSize="100" Caption="Content" IsNewNode="True">
               <LayoutItem Id="PurchaseReturnRequestDetails" ViewItem="PurchaseReturnRequestDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
@@ -4210,6 +4236,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Autofc9a5038-75a3-4986-8375-51127cadfd34" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="59.046454767726161" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="20.171149144254279" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="20.78239608801956" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -4274,8 +4305,8 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" RelativeSize="45.1219512195122" Direction="Horizontal">
-            <LayoutGroup Id="PurchaseReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.443757725587147" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="40.808823529411768" Direction="Horizontal">
+            <LayoutGroup Id="PurchaseReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.388753056234719" IsNewNode="True">
               <LayoutItem Id="Supplier" ViewItem="Supplier" Index="0" RelativeSize="15.315315315315315" IsNewNode="True" />
               <LayoutItem Id="SupplierName" ViewItem="SupplierName" Index="1" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="Requestor" ViewItem="Requestor" Index="2" RelativeSize="11.711711711711711" IsNewNode="True" />
@@ -4285,7 +4316,7 @@
               <LayoutItem Id="Series" ViewItem="Series" Index="6" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="7" RelativeSize="14.414414414414415" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="PurchaseReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.556242274412853" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.611246943765281" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="15.315315315315315" IsNewNode="True" />
               <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="DocDate" ViewItem="DocDate" Index="2" RelativeSize="11.711711711711711" IsNewNode="True" />
@@ -4321,7 +4352,7 @@
               </LayoutGroup>
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="54.8780487804878">
+          <TabbedGroup Id="Tabs" RelativeSize="52.941176470588232">
             <LayoutGroup Id="PurchaseReturnDetails" RelativeSize="100">
               <LayoutItem Id="PurchaseReturnDetails" RelativeSize="100" />
             </LayoutGroup>
@@ -4332,6 +4363,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto3c344670-9419-45d4-bfc3-7d5a02c53f1f" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="56.356968215158922" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="21.5158924205379" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="22.127139364303179" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -4366,14 +4402,16 @@
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
         <PropertyEditor Id="Supplier" PropertyName="Supplier" IsNewNode="True" />
         <PropertyEditor Id="SupplierName" PropertyName="SupplierName" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="45.1219512195122" IsNewNode="True">
-            <LayoutGroup Id="PurchaseReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.443757725587147" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="40.808823529411768" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.388753056234719" IsNewNode="True">
               <LayoutItem Id="Supplier" ViewItem="Supplier" Index="0" RelativeSize="15.315315315315315" IsNewNode="True" />
               <LayoutItem Id="SupplierName" ViewItem="SupplierName" Index="1" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="Requestor" ViewItem="Requestor" Index="2" RelativeSize="11.711711711711711" IsNewNode="True" />
@@ -4383,7 +4421,7 @@
               <LayoutItem Id="Series" ViewItem="Series" Index="6" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="Remarks" ViewItem="Remarks" Index="7" RelativeSize="14.414414414414415" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="PurchaseReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.556242274412853" IsNewNode="True">
+            <LayoutGroup Id="PurchaseReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.611246943765281" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="15.315315315315315" IsNewNode="True" />
               <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="11.711711711711711" IsNewNode="True" />
               <LayoutItem Id="DocDate" ViewItem="DocDate" Index="2" RelativeSize="11.711711711711711" IsNewNode="True" />
@@ -4394,7 +4432,7 @@
               <LayoutItem Id="PRPrintStatus" ViewItem="PRPrintStatus" Index="7" RelativeSize="14.414414414414415" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="54.8780487804878" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="52.941176470588232" IsNewNode="True">
             <LayoutGroup Id="PurchaseReturnDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="PurchaseReturnDetails" ViewItem="PurchaseReturnDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
@@ -4405,6 +4443,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto7b79e97d-b7d7-4a36-a65d-3844f11b8b94" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="6.25" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="56.356968215158922" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="21.5158924205379" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="22.127139364303179" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -5562,16 +5605,16 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" RelativeSize="34.552845528455286" Direction="Horizontal">
-            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.9938195302843" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="27.777777777777779" Direction="Horizontal">
+            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.895448954489545" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="Customer" ViewItem="Customer" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="ContactPerson" ViewItem="ContactPerson" Index="3" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="4" RelativeSize="34.117647058823529" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.0061804697157" Caption="SalesRefundRequests_col2" IsNewNode="True">
-              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.483146067415731" IsNewNode="True">
+            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.104551045510455" Caption="SalesRefundRequests_col2" IsNewNode="True">
+              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.660714285714292" IsNewNode="True">
                 <LayoutItem Id="DocDate" ViewItem="DocDate" Index="0" RelativeSize="20" IsNewNode="True" />
                 <LayoutItem Id="PostingDate" ViewItem="PostingDate" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -5579,7 +5622,7 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="4" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="5" RelativeSize="18.823529411764707" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.516853932584269" IsNewNode="True" />
+              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.339285714285715" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="SalesRefundRequests" RelativeSize="100" Removed="True">
               <LayoutGroup Id="SalesRefundRequests_col1" RelativeSize="50">
@@ -5604,45 +5647,45 @@
               </LayoutGroup>
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="65.447154471544721">
+          <TabbedGroup Id="Tabs" RelativeSize="38.888888888888886">
             <LayoutGroup Id="SalesRefundReqDetails" RelativeSize="100">
               <LayoutItem Id="SalesRefundReqDetails" RelativeSize="100" />
             </LayoutGroup>
             <LayoutGroup Id="Item1" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="68.613138686131393" IsNewNode="True" />
+              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="56.565656565656568" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesRefundReqDocTrail" RelativeSize="100" Index="3">
@@ -5658,6 +5701,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto6f20cae8-e8ab-49a1-ae93-66cb9fb8a97a" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="33.333333333333336" IsNewNode="True">
+            <LayoutItem Id="Item3" Index="0" RelativeSize="41.082410824108244" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="29.15129151291513" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.76629766297663" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -5715,21 +5763,23 @@
         <PropertyEditor Id="SAPDocNum" PropertyName="SAPDocNum" IsNewNode="True" />
         <ActionContainerViewItem Id="SFR Inquiry Item" ActionContainer="ListView" Caption="SFR Inquiry Item" Orientation="Vertical" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="34.552845528455286" IsNewNode="True">
-            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.746600741656366" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="27.777777777777779" IsNewNode="True">
+            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.649446494464947" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="Customer" ViewItem="Customer" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="ContactPerson" ViewItem="ContactPerson" Index="3" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="4" RelativeSize="34.117647058823529" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.253399258343634" IsNewNode="True">
-              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.601789709172266" IsNewNode="True">
+            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.350553505535053" IsNewNode="True">
+              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.777777777777771" IsNewNode="True">
                 <LayoutItem Id="DocDate" ViewItem="DocDate" Index="0" RelativeSize="20" IsNewNode="True" />
                 <LayoutItem Id="PostingDate" ViewItem="PostingDate" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -5737,48 +5787,48 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="4" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="5" RelativeSize="18.823529411764707" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.398210290827741" IsNewNode="True" />
+              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.222222222222221" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="65.447154471544721" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="38.888888888888886" IsNewNode="True">
             <LayoutGroup Id="SalesRefundReqDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="SalesRefundReqDetails" ViewItem="SalesRefundReqDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="Item1" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="68.613138686131393" IsNewNode="True" />
+              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="56.565656565656568" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesRefundReqDocTrail" Index="3" ShowCaption="True" RelativeSize="100" IsNewNode="True">
@@ -5794,6 +5844,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto4f299aa3-6422-4972-af4a-dbd5b6cba555" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="33.333333333333336" IsNewNode="True">
+            <LayoutItem Id="Item3" Index="0" RelativeSize="41.082410824108244" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="29.15129151291513" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.76629766297663" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -5851,21 +5906,23 @@
         <PropertyEditor Id="SAPDocNum" PropertyName="SAPDocNum" IsNewNode="True" />
         <ActionContainerViewItem Id="SFR Inquiry Item" ActionContainer="ListView" Caption="SFR Inquiry Item" Orientation="Vertical" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="34.552845528455286" IsNewNode="True">
-            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.746600741656366" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="27.777777777777779" IsNewNode="True">
+            <LayoutGroup Id="SalesRefundRequests_col1" ShowCaption="False" Index="0" RelativeSize="44.649446494464947" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="20" IsNewNode="True" />
               <LayoutItem Id="Customer" ViewItem="Customer" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="ContactPerson" ViewItem="ContactPerson" Index="3" RelativeSize="15.294117647058824" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="4" RelativeSize="34.117647058823529" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.253399258343634" IsNewNode="True">
-              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.601789709172266" IsNewNode="True">
+            <LayoutGroup Id="SalesRefundRequests_col2" ShowCaption="False" Direction="Horizontal" Index="1" RelativeSize="55.350553505535053" IsNewNode="True">
+              <LayoutGroup Id="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f" ShowCaption="False" Caption="Auto2ce6cee2-cbfe-49bf-8b80-cad0a73e0b8f(10)" Index="0" RelativeSize="73.777777777777771" IsNewNode="True">
                 <LayoutItem Id="DocDate" ViewItem="DocDate" Index="0" RelativeSize="20" IsNewNode="True" />
                 <LayoutItem Id="PostingDate" ViewItem="PostingDate" Index="1" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="2" RelativeSize="15.294117647058824" IsNewNode="True" />
@@ -5873,48 +5930,48 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="4" RelativeSize="15.294117647058824" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="5" RelativeSize="18.823529411764707" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.398210290827741" IsNewNode="True" />
+              <LayoutItem Id="SFR Inquiry Item" ViewItem="SFR Inquiry Item" Index="1" RelativeSize="26.222222222222221" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="65.447154471544721" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="38.888888888888886" IsNewNode="True">
             <LayoutGroup Id="SalesRefundReqDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="SalesRefundReqDetails" ViewItem="SalesRefundReqDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="Item1" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto89f6787c-a399-4e4d-b26f-9883068bec22" ShowCaption="False" Caption="Auto89f6787c-a399-4e4d-b26f-9883068bec22(21)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto8997c333-6f41-458a-9fa7-cd281a6c566f" ShowCaption="False" Caption="Auto8997c333-6f41-458a-9fa7-cd281a6c566f(32)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.809402795425669" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="68.613138686131393" IsNewNode="True" />
+              <LayoutGroup Id="Auto7dedc906-6c92-412d-9451-83b70686d8cf" ShowCaption="False" Caption="Auto7dedc906-6c92-412d-9451-83b70686d8cf(41)" Index="0" RelativeSize="49.810366624525919" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="56.565656565656568" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.190597204574331" IsNewNode="True">
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="12.408759124087592" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="9.4890510948905114" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="40.145985401459853" IsNewNode="True" />
+              <LayoutGroup Id="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb" ShowCaption="False" Caption="Auto5fd2f63f-4b09-4a4a-a6c8-e537ea0a64fb(46)" Index="1" RelativeSize="50.189633375474081" IsNewNode="True">
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="0" RelativeSize="17.171717171717173" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="1" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="2" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="3" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="4" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="5" RelativeSize="13.131313131313131" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="6" RelativeSize="17.171717171717173" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesRefundReqDocTrail" Index="3" ShowCaption="True" RelativeSize="100" IsNewNode="True">
@@ -5930,6 +5987,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Autof8d7f14b-b0b8-4be8-9fb4-524013b71051" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="33.333333333333336" IsNewNode="True">
+            <LayoutItem Id="Item3" Index="0" RelativeSize="41.082410824108244" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="29.15129151291513" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.76629766297663" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -6190,8 +6252,8 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" RelativeSize="39.837398373983739" Direction="Horizontal">
-            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.779975278121135" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="36.029411764705884" Direction="Horizontal">
+            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.687041564792175" IsNewNode="True">
               <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Salesperson" ViewItem="Salesperson" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6200,8 +6262,8 @@
               <LayoutItem Id="CurrencyRate" ViewItem="CurrencyRate" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.220024721878865" Direction="Horizontal" Caption="SalesReturnRequests_col2" IsNewNode="True">
-              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="74.734607218683649" IsNewNode="True">
+            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.312958435207825" Direction="Horizontal" Caption="SalesReturnRequests_col2" IsNewNode="True">
+              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="75.05241090146751" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6210,7 +6272,7 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="25.265392781316347" IsNewNode="True" />
+              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="24.947589098532493" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnRequests" RelativeSize="100" Removed="True">
               <LayoutGroup Id="SalesReturnRequests_col1" RelativeSize="50">
@@ -6234,47 +6296,47 @@
               </LayoutGroup>
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="60.162601626016261">
+          <TabbedGroup Id="Tabs" RelativeSize="48.529411764705884">
             <LayoutGroup Id="SalesReturnRequestDetails" RelativeSize="100">
               <LayoutItem Id="SalesReturnRequestDetails" RelativeSize="100" />
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="33.87096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="26.785714285714285" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item3" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="65.3225806451613" IsNewNode="True" />
+              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="61.607142857142854" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnRequestDocTrail" RelativeSize="100" Index="3">
@@ -6293,6 +6355,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Autoee069c7b-287d-4f38-bb9a-5f6c5dca7eda" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="15.441176470588236" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="41.442542787286065" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="28.973105134474327" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.584352078239608" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -6356,14 +6423,16 @@
         <PropertyEditor Id="ShippingAddressfield" PropertyName="ShippingAddressfield" MaxLength="500" RowCount="4" IsNewNode="True" />
         <ActionContainerViewItem Id="SRR Inquiry Item" ActionContainer="ListView" Caption="SRR Inquiry Item" Orientation="Vertical" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="39.837398373983739" IsNewNode="True">
-            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.779975278121135" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="36.029411764705884" IsNewNode="True">
+            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.687041564792175" IsNewNode="True">
               <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Salesperson" ViewItem="Salesperson" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6372,8 +6441,8 @@
               <LayoutItem Id="CurrencyRate" ViewItem="CurrencyRate" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.220024721878865" Direction="Horizontal" IsNewNode="True">
-              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="74.734607218683649" IsNewNode="True">
+            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.312958435207825" Direction="Horizontal" IsNewNode="True">
+              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="75.05241090146751" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6382,50 +6451,50 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="25.265392781316347" IsNewNode="True" />
+              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="24.947589098532493" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="60.162601626016261" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="48.529411764705884" IsNewNode="True">
             <LayoutGroup Id="SalesReturnRequestDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="SalesReturnRequestDetails" ViewItem="SalesReturnRequestDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="33.87096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="26.785714285714285" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item3" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="65.3225806451613" IsNewNode="True" />
+              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="61.607142857142854" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnRequestDocTrail" Index="3" ShowCaption="True" RelativeSize="100" IsNewNode="True">
@@ -6441,6 +6510,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Autoa983cf7f-5f77-4c9f-b03d-96d4f8cd916e" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="15.441176470588236" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="41.442542787286065" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="28.973105134474327" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.584352078239608" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -6504,14 +6578,16 @@
         <PropertyEditor Id="ShippingAddressfield" PropertyName="ShippingAddressfield" MaxLength="500" RowCount="4" IsNewNode="True" />
         <ActionContainerViewItem Id="SRR Inquiry Item" ActionContainer="ListView" Caption="SRR Inquiry Item" Orientation="Vertical" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="39.837398373983739" IsNewNode="True">
-            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.779975278121135" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="36.029411764705884" IsNewNode="True">
+            <LayoutGroup Id="SalesReturnRequests_col1" ShowCaption="False" Index="0" RelativeSize="41.687041564792175" IsNewNode="True">
               <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Salesperson" ViewItem="Salesperson" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6520,8 +6596,8 @@
               <LayoutItem Id="CurrencyRate" ViewItem="CurrencyRate" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.220024721878865" Direction="Horizontal" IsNewNode="True">
-              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="74.734607218683649" IsNewNode="True">
+            <LayoutGroup Id="SalesReturnRequests_col2" ShowCaption="False" Index="1" RelativeSize="58.312958435207825" Direction="Horizontal" IsNewNode="True">
+              <LayoutGroup Id="Auto68161cc5-b83e-48bd-9400-10ceeea9c221" ShowCaption="False" Caption="Auto68161cc5-b83e-48bd-9400-10ceeea9c221(10)" Index="0" RelativeSize="75.05241090146751" IsNewNode="True">
                 <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
                 <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="AppStatus" ViewItem="AppStatus" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6530,50 +6606,50 @@
                 <LayoutItem Id="Remarks" ViewItem="Remarks" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
                 <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="25.265392781316347" IsNewNode="True" />
+              <LayoutItem Id="SRR Inquiry Item" ViewItem="SRR Inquiry Item" Index="1" RelativeSize="24.947589098532493" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="60.162601626016261" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="48.529411764705884" IsNewNode="True">
             <LayoutGroup Id="SalesReturnRequestDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="SalesReturnRequestDetails" ViewItem="SalesReturnRequestDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="33.87096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autod16168ff-303b-4a84-b317-262e2a7e31ff" ShowCaption="False" Caption="Autod16168ff-303b-4a84-b317-262e2a7e31ff(24)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="26.785714285714285" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd" ShowCaption="False" Caption="Auto1ca9992c-cdb7-455b-9570-9e915a832ebd(35)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item3" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="65.3225806451613" IsNewNode="True" />
+              <LayoutGroup Id="Autodc3a9f44-aa1b-412c-8184-b75168741fae" ShowCaption="False" Caption="Autodc3a9f44-aa1b-412c-8184-b75168741fae(45)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="61.607142857142854" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0" ShowCaption="False" Caption="Auto6a2892aa-c29f-4dc1-b3a2-c2c9572e1fd0(50)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnRequestDocTrail" Index="3" ShowCaption="True" RelativeSize="100" IsNewNode="True">
@@ -6589,6 +6665,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto6da7e6b7-807f-4aa0-9766-c40600cb3d18" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="15.441176470588236" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="41.442542787286065" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="28.973105134474327" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.584352078239608" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -6653,8 +6734,8 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" RelativeSize="39.837398373983739" Direction="Horizontal">
-            <LayoutGroup Id="SalesReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.320148331273174" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="36.029411764705884" Direction="Horizontal">
+            <LayoutGroup Id="SalesReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.1442542787286" IsNewNode="True">
               <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Salesperson" ViewItem="Salesperson" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6663,7 +6744,7 @@
               <LayoutItem Id="CurrencyRate" ViewItem="CurrencyRate" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.679851668726826" IsNewNode="True">
+            <LayoutGroup Id="SalesReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.8557457212714" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="DocDate" ViewItem="DocDate" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6698,47 +6779,47 @@
               </LayoutGroup>
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" RelativeSize="60.162601626016261">
+          <TabbedGroup Id="Tabs" RelativeSize="48.529411764705884">
             <LayoutGroup Id="SalesReturnDetails" RelativeSize="100">
               <LayoutItem Id="SalesReturnDetails" RelativeSize="100" />
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto77656373-e3b0-40b4-b2de-409902286ab7" ShowCaption="False" Caption="Auto77656373-e3b0-40b4-b2de-409902286ab7(22)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="33.87096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto77656373-e3b0-40b4-b2de-409902286ab7" ShowCaption="False" Caption="Auto77656373-e3b0-40b4-b2de-409902286ab7(22)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="26.785714285714285" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682" ShowCaption="False" Caption="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682(33)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682" ShowCaption="False" Caption="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682(33)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item3" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df" ShowCaption="False" Caption="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df(43)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="65.3225806451613" IsNewNode="True" />
+              <LayoutGroup Id="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df" ShowCaption="False" Caption="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df(43)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="61.607142857142854" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929" ShowCaption="False" Caption="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929(48)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929" ShowCaption="False" Caption="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929(48)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnDocTrail" RelativeSize="100" Index="3">
@@ -6748,6 +6829,11 @@
               <LayoutItem Id="AuditTrail" RelativeSize="100" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto4877a79c-dacf-4eab-b218-aa8cb3246713" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="15.441176470588236" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="41.442542787286065" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="28.973105134474327" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.584352078239608" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>
@@ -6807,14 +6893,16 @@
         <PropertyEditor Id="ShippingAddress" PropertyName="ShippingAddress" IsNewNode="True" />
         <PropertyEditor Id="ShippingAddressfield" PropertyName="ShippingAddressfield" MaxLength="500" RowCount="4" IsNewNode="True" />
         <PropertyEditor Id="Status" PropertyName="Status" IsNewNode="True" />
+        <PropertyEditor Id="Total" PropertyName="Total" IsNewNode="True" />
+        <PropertyEditor Id="TotalQty" PropertyName="TotalQty" IsNewNode="True" />
         <PropertyEditor Id="Transporter" PropertyName="Transporter" IsNewNode="True" />
         <PropertyEditor Id="UpdateDate" PropertyName="UpdateDate" IsNewNode="True" />
         <PropertyEditor Id="UpdateUser" PropertyName="UpdateUser" IsNewNode="True" />
       </Items>
       <Layout IsNewNode="True">
         <LayoutGroup Id="Main" Index="0" ShowCaption="False" RelativeSize="100" IsNewNode="True">
-          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="39.837398373983739" IsNewNode="True">
-            <LayoutGroup Id="SalesReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.320148331273174" IsNewNode="True">
+          <LayoutGroup Id="SimpleEditors" Index="0" Direction="Horizontal" ShowCaption="False" RelativeSize="36.029411764705884" IsNewNode="True">
+            <LayoutGroup Id="SalesReturns_col1" ShowCaption="False" Index="0" RelativeSize="49.1442542787286" IsNewNode="True">
               <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="CustomerName" ViewItem="CustomerName" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Salesperson" ViewItem="Salesperson" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6823,7 +6911,7 @@
               <LayoutItem Id="CurrencyRate" ViewItem="CurrencyRate" Index="5" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="Reference" ViewItem="Reference" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
-            <LayoutGroup Id="SalesReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.679851668726826" IsNewNode="True">
+            <LayoutGroup Id="SalesReturns_col2" ShowCaption="False" Index="1" RelativeSize="50.8557457212714" IsNewNode="True">
               <LayoutItem Id="DocNum" ViewItem="DocNum" Index="0" RelativeSize="17.346938775510203" IsNewNode="True" />
               <LayoutItem Id="Status" ViewItem="Status" Index="1" RelativeSize="13.26530612244898" IsNewNode="True" />
               <LayoutItem Id="DocDate" ViewItem="DocDate" Index="2" RelativeSize="13.26530612244898" IsNewNode="True" />
@@ -6833,47 +6921,47 @@
               <LayoutItem Id="EIVConsolidate" ViewItem="EIVConsolidate" Index="6" RelativeSize="16.3265306122449" IsNewNode="True" />
             </LayoutGroup>
           </LayoutGroup>
-          <TabbedGroup Id="Tabs" Index="1" RelativeSize="60.162601626016261" IsNewNode="True">
+          <TabbedGroup Id="Tabs" Index="1" RelativeSize="48.529411764705884" IsNewNode="True">
             <LayoutGroup Id="SalesReturnDetails" Index="0" ShowCaption="True" RelativeSize="100" IsNewNode="True">
               <LayoutItem Id="SalesReturnDetails" ViewItem="SalesReturnDetails" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
             <LayoutGroup Id="Item2" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="1" Caption="E-Invoice Buyer" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto77656373-e3b0-40b4-b2de-409902286ab7" ShowCaption="False" Caption="Auto77656373-e3b0-40b4-b2de-409902286ab7(22)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="33.87096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Auto77656373-e3b0-40b4-b2de-409902286ab7" ShowCaption="False" Caption="Auto77656373-e3b0-40b4-b2de-409902286ab7(22)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVBuyerName" ViewItem="EIVBuyerName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerTIN" ViewItem="EIVBuyerTIN" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegNum" ViewItem="EIVBuyerRegNum" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerRegTyp" ViewItem="EIVBuyerRegTyp" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerSSTRegNum" ViewItem="EIVBuyerSSTRegNum" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerEmail" ViewItem="EIVBuyerEmail" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVBuyerContact" ViewItem="EIVBuyerContact" Index="6" RelativeSize="26.785714285714285" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682" ShowCaption="False" Caption="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682(33)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682" ShowCaption="False" Caption="Autoa9a5eee8-0c93-4901-bcb7-8bc13ce93682(33)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="BillingAddress" ViewItem="BillingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1B" ViewItem="EIVAddressLine1B" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2B" ViewItem="EIVAddressLine2B" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3B" ViewItem="EIVAddressLine3B" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneB" ViewItem="EIVPostalZoneB" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameB" ViewItem="EIVCityNameB" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateB" ViewItem="EIVStateB" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryB" ViewItem="EIVCountryB" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="Item3" ShowCaption="True" CaptionLocation="Top" Direction="Horizontal" Index="2" Caption="E-Invoice Recipient" RelativeSize="100" IsNewNode="True">
-              <LayoutGroup Id="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df" ShowCaption="False" Caption="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df(43)" Index="0" RelativeSize="49.936467598475225" IsNewNode="True">
-                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="65.3225806451613" IsNewNode="True" />
+              <LayoutGroup Id="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df" ShowCaption="False" Caption="Auto8c238a59-a393-4b82-bb3d-efc7c572d5df(43)" Index="0" RelativeSize="49.874371859296481" IsNewNode="True">
+                <LayoutItem Id="EIVShippingName" ViewItem="EIVShippingName" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingTin" ViewItem="EIVShippingTin" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegTyp" ViewItem="EIVShippingRegTyp" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVShippingRegNum" ViewItem="EIVShippingRegNum" Index="3" RelativeSize="61.607142857142854" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929" ShowCaption="False" Caption="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929(48)" Index="1" RelativeSize="50.063532401524775" IsNewNode="True">
-                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="13.709677419354838" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="10.483870967741936" IsNewNode="True" />
-                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="23.387096774193548" IsNewNode="True" />
+              <LayoutGroup Id="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929" ShowCaption="False" Caption="Autofb9da5d3-ffa3-4a62-bec8-757fa74f5929(48)" Index="1" RelativeSize="50.125628140703519" IsNewNode="True">
+                <LayoutItem Id="ShippingAddress" ViewItem="ShippingAddress" Index="0" RelativeSize="15.178571428571429" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine1S" ViewItem="EIVAddressLine1S" Index="1" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine2S" ViewItem="EIVAddressLine2S" Index="2" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVAddressLine3S" ViewItem="EIVAddressLine3S" Index="3" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVPostalZoneS" ViewItem="EIVPostalZoneS" Index="4" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCityNameS" ViewItem="EIVCityNameS" Index="5" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVStateS" ViewItem="EIVStateS" Index="6" RelativeSize="11.607142857142858" IsNewNode="True" />
+                <LayoutItem Id="EIVCountryS" ViewItem="EIVCountryS" Index="7" RelativeSize="15.178571428571429" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
             <LayoutGroup Id="SalesReturnDocTrail" Index="3" ShowCaption="True" RelativeSize="100" IsNewNode="True">
@@ -6883,6 +6971,11 @@
               <LayoutItem Id="AuditTrail" ViewItem="AuditTrail" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True" />
             </LayoutGroup>
           </TabbedGroup>
+          <LayoutGroup Id="Auto5ef2520b-bcb6-4649-8312-3eab097ee161" ShowCaption="False" Caption="" Direction="Horizontal" Index="2" RelativeSize="15.441176470588236" IsNewNode="True">
+            <LayoutItem Id="Item1" Index="0" RelativeSize="41.442542787286065" IsNewNode="True" />
+            <LayoutItem Id="TotalQty" ViewItem="TotalQty" Index="1" RelativeSize="28.973105134474327" IsNewNode="True" />
+            <LayoutItem Id="Total" ViewItem="Total" Index="2" RelativeSize="29.584352078239608" IsNewNode="True" />
+          </LayoutGroup>
         </LayoutGroup>
       </Layout>
     </DetailView>

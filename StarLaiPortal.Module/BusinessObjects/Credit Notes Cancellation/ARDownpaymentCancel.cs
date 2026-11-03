@@ -291,35 +291,35 @@ namespace StarLaiPortal.Module.BusinessObjects.Credit_Notes_Cancellation
         }
 
         // Start ver 1.0.34
-        //private decimal _TotalQty;
-        //[XafDisplayName("Total Qty")]
-        //[Appearance("TotalQty", Enabled = false)]
-        //[DbType("numeric(18,6)")]
-        //[ModelDefault("DisplayFormat", "{0:N0}")]
-        //[Index(23), VisibleInListView(true), VisibleInDetailView(true), VisibleInLookupListView(false)]
-        //public decimal TotalQty
-        //{
-        //    get { return _TotalQty; }
-        //    set
-        //    {
-        //        SetPropertyValue("TotalQty", ref _TotalQty, value);
-        //    }
-        //}
+        private decimal _TotalQty;
+        [XafDisplayName("Total Qty")]
+        [Appearance("TotalQty", Enabled = false)]
+        [DbType("numeric(18,6)")]
+        [ModelDefault("DisplayFormat", "{0:N0}")]
+        [Index(23), VisibleInListView(true), VisibleInDetailView(true), VisibleInLookupListView(false)]
+        public decimal TotalQty
+        {
+            get { return _TotalQty; }
+            set
+            {
+                SetPropertyValue("TotalQty", ref _TotalQty, value);
+            }
+        }
 
-        //private decimal _Total;
-        //[XafDisplayName("Total Amt")]
-        //[Appearance("Total", Enabled = false)]
-        //[DbType("numeric(18,6)")]
-        //[ModelDefault("DisplayFormat", "{0:n2}")]
-        //[Index(25), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(false)]
-        //public decimal Total
-        //{
-        //    get { return _Total; }
-        //    set
-        //    {
-        //        SetPropertyValue("Total", ref _Total, value);
-        //    }
-        //}
+        private decimal _Total;
+        [XafDisplayName("Total Amt")]
+        [Appearance("Total", Enabled = false)]
+        [DbType("numeric(18,6)")]
+        [ModelDefault("DisplayFormat", "{0:n2}")]
+        [Index(25), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(false)]
+        public decimal Total
+        {
+            get { return _Total; }
+            set
+            {
+                SetPropertyValue("Total", ref _Total, value);
+            }
+        }
         // End ver 1.0.34
 
         private string _AppUser;
@@ -434,19 +434,19 @@ namespace StarLaiPortal.Module.BusinessObjects.Credit_Notes_Cancellation
         public XPCollection<ARDownpaymentCancelDetails> ARDownpaymentCancelDetails
         {
             // Start ver 1.0.34
-            get { return GetCollection<ARDownpaymentCancelDetails>("ARDownpaymentCancelDetails"); }
-            //get
-            //{
-            //    //get { return GetCollection<ARDownpaymentCancelDetails>("ARDownpaymentCancelDetails"); }
+            //get { return GetCollection<ARDownpaymentCancelDetails>("ARDownpaymentCancelDetails"); }
+            get
+            {
+                //get { return GetCollection<ARDownpaymentCancelDetails>("ARDownpaymentCancelDetails"); }
 
-            //    var collection = GetCollection<ARDownpaymentCancelDetails>(
-            //        nameof(ARDownpaymentCancelDetails));
+                var collection = GetCollection<ARDownpaymentCancelDetails>(
+                    nameof(ARDownpaymentCancelDetails));
 
-            //    collection.CollectionChanged -= Details_CollectionChanged;
-            //    collection.CollectionChanged += Details_CollectionChanged;
+                collection.CollectionChanged -= Details_CollectionChanged;
+                collection.CollectionChanged += Details_CollectionChanged;
 
-            //    return collection;
-            //}
+                return collection;
+            }
             // End ver 1.0.34
         }
 
@@ -526,16 +526,16 @@ namespace StarLaiPortal.Module.BusinessObjects.Credit_Notes_Cancellation
         }
 
         // Start ver 1.0.34
-        //private void Details_CollectionChanged(object sender, XPCollectionChangedEventArgs e)
-        //{
-        //    RecalculateTotals();
-        //}
+        private void Details_CollectionChanged(object sender, XPCollectionChangedEventArgs e)
+        {
+            RecalculateTotals();
+        }
 
-        //public void RecalculateTotals()
-        //{
-        //    Total = ARDownpaymentCancelDetails.Sum(x => x.Total);
-        //    TotalQty = ARDownpaymentCancelDetails.Sum(x => x.Quantity);
-        //}
+        public void RecalculateTotals()
+        {
+            Total = ARDownpaymentCancelDetails.Sum(x => x.Total);
+            TotalQty = ARDownpaymentCancelDetails.Sum(x => x.Quantity);
+        }
         // End ver 1.0.34
     }
 }
