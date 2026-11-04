@@ -47,6 +47,7 @@ using System.Web.UI.WebControls;
 // 2026-05-28 - enhance picking inquiry to SP - ver 1.0.29
 // 2026-08-10 - add new container setup - ver 1.0.31
 // 2026-09-07 - add sales order detail inquiry SP - ver 1.0.32
+// 2026-11-04 - add new EMC inquiry - ver 1.0.34
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -734,6 +735,47 @@ namespace StarLaiPortal.Module.Controllers
                 e.Handled = true;
             }
             // End ver 1.0.32
+
+            // Start ver 1.0.34
+            if (e.ActionArguments.SelectedChoiceActionItem.Id == "EMContainerInquiry_ListView")
+            {
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                var nonPersistentOS = Application.CreateObjectSpace(typeof(EMContainerInquiry));
+                EMContainerInquiry list = nonPersistentOS.CreateObject<EMContainerInquiry>();
+
+                DetailView detailView = Application.CreateDetailView(nonPersistentOS, list);
+                detailView.ViewEditMode = DevExpress.ExpressApp.Editors.ViewEditMode.Edit;
+
+                e.ActionArguments.ShowViewParameters.CreatedView = detailView;
+                e.Handled = true;
+            }
+
+            if (e.ActionArguments.SelectedChoiceActionItem.Id == "EMContainerDOInquiry_ListView")
+            {
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                var nonPersistentOS = Application.CreateObjectSpace(typeof(EMContainerDOInquiry));
+                EMContainerDOInquiry list = nonPersistentOS.CreateObject<EMContainerDOInquiry>();
+
+                DetailView detailView = Application.CreateDetailView(nonPersistentOS, list);
+                detailView.ViewEditMode = DevExpress.ExpressApp.Editors.ViewEditMode.Edit;
+
+                e.ActionArguments.ShowViewParameters.CreatedView = detailView;
+                e.Handled = true;
+            }
+
+            if (e.ActionArguments.SelectedChoiceActionItem.Id == "EMContainerDODetailInquiry_ListView")
+            {
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                var nonPersistentOS = Application.CreateObjectSpace(typeof(EMContainerDODetailInquiry));
+                EMContainerDODetailInquiry list = nonPersistentOS.CreateObject<EMContainerDODetailInquiry>();
+
+                DetailView detailView = Application.CreateDetailView(nonPersistentOS, list);
+                detailView.ViewEditMode = DevExpress.ExpressApp.Editors.ViewEditMode.Edit;
+
+                e.ActionArguments.ShowViewParameters.CreatedView = detailView;
+                e.Handled = true;
+            }
+            // End ver 1.0.34
 
             // Start ver 1.0.15
             if (DateTime.Now.Minute.ToString("00").Substring(1, 1) == "0" ||

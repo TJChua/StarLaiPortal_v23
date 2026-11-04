@@ -499,7 +499,14 @@
           <Item Id="DailyDeliveryOrders_ListView" Index="7" />
         </Items>
       </Item>
-      <Item Id="East Malaysia Container" Index="14" />
+      <Item Id="East Malaysia Container" Index="14">
+        <Items>
+          <Item Id="EMContainer_ListView" Index="0" />
+          <Item Id="EMContainerInquiry_ListView" Index="1" />
+          <Item Id="EMContainerDOInquiry_ListView" Index="2" />
+          <Item Id="EMContainerDODetailInquiry_ListView" Index="3" />
+        </Items>
+      </Item>
       <Item Id="Purchase Order" Index="15" Visible="True">
         <Items>
           <Item Id="PurchaseOrders_ListView" Index="0" />
@@ -2026,6 +2033,48 @@
       </Columns>
     </ListView>
     <DetailView Id="EMContainerDocTrail_DetailView" AllowEdit="False" />
+    <DetailView Id="EMContainerDODetailInquiry_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="21.651376146788991" Direction="Horizontal">
+            <LayoutGroup Id="EMContainerDODetailInquiry_col1" ShowCaption="False" Index="0" RelativeSize="49.877450980392155" IsNewNode="True">
+              <LayoutItem Id="DateFrom" ViewItem="DateFrom" Index="0" RelativeSize="28.8135593220339" IsNewNode="True" />
+              <LayoutItem Id="DateTo" ViewItem="DateTo" Index="1" RelativeSize="22.033898305084747" IsNewNode="True" />
+              <LayoutItem Id="Status" ViewItem="Status" Index="2" RelativeSize="49.152542372881356" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="EMContainerDODetailInquiry_col2" ShowCaption="False" Index="1" RelativeSize="50.122549019607845" IsNewNode="True">
+              <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="28.8135593220339" IsNewNode="True" />
+              <LayoutItem Id="EMContainerNo" ViewItem="EMContainerNo" Index="1" RelativeSize="22.033898305084747" IsNewNode="True" />
+              <LayoutItem Id="PortalSO" ViewItem="PortalSO" Index="2" RelativeSize="22.033898305084747" IsNewNode="True" />
+              <LayoutItem Id="ItemCode" ViewItem="ItemCode" Index="3" RelativeSize="27.118644067796609" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="EMContainerDODetailInquiry" RelativeSize="100" Removed="True">
+              <LayoutGroup Id="EMContainerDODetailInquiry_col1" RelativeSize="49.936948297604033">
+                <LayoutItem Id="Customer" Removed="True" />
+                <LayoutItem Id="DateFrom" RelativeSize="28.333333333333332" />
+                <LayoutItem Id="DateTo" RelativeSize="21.666666666666668" />
+                <LayoutItem Id="Status" RelativeSize="50" />
+              </LayoutGroup>
+              <LayoutGroup Id="EMContainerDODetailInquiry_col2" RelativeSize="50.063051702395967">
+                <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="28.333333333333332" IsNewNode="True" />
+                <LayoutItem Id="ContainerNo" Index="1" RelativeSize="21.666666666666668" />
+                <LayoutItem Id="PortalSO" Index="2" RelativeSize="21.666666666666668" />
+                <LayoutItem Id="ItemCode" Index="3" RelativeSize="28.333333333333332" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutGroup Id="Results_Group" Direction="Vertical" RelativeSize="78.348623853211009">
+            <LayoutItem Id="Results" RelativeSize="100" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="EMContainerDODetailInquiry_Results_ListView">
+      <Columns>
+        <ColumnInfo Id="CustomerName" SortIndex="-1" SortOrder="None" />
+      </Columns>
+    </ListView>
+    <DetailView Id="EMContainerDODetailInquiryResult_DetailView" AllowEdit="False" />
     <DetailView Id="EMContainerDODetails_DetailView">
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
@@ -2052,6 +2101,55 @@
         </LayoutGroup>
       </Layout>
     </DetailView>
+    <DetailView Id="EMContainerDOInquiry_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" Direction="Horizontal" RelativeSize="16.880733944954127">
+            <LayoutGroup Id="EMContainerDOInquiry_col1" ShowCaption="False" Index="0" RelativeSize="49.877450980392155" IsNewNode="True">
+              <LayoutItem Id="DateFrom" ViewItem="DateFrom" Index="0" RelativeSize="36.956521739130437" IsNewNode="True" />
+              <LayoutItem Id="DateTo" ViewItem="DateTo" Index="1" RelativeSize="28.260869565217391" IsNewNode="True" />
+              <LayoutItem Id="Status" ViewItem="Status" Index="2" RelativeSize="34.782608695652172" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="EMContainerDOInquiry_col2" ShowCaption="False" Index="1" RelativeSize="50.122549019607845" IsNewNode="True">
+              <LayoutItem Id="Customer" ViewItem="Customer" Index="0" RelativeSize="36.956521739130437" IsNewNode="True" />
+              <LayoutItem Id="EMContainerNo" ViewItem="EMContainerNo" Index="1" RelativeSize="28.260869565217391" IsNewNode="True" />
+              <LayoutItem Id="PortalSO" ViewItem="PortalSO" Index="2" RelativeSize="34.782608695652172" IsNewNode="True" />
+            </LayoutGroup>
+            <LayoutGroup Id="EMContainerDOInquiry" Removed="True" />
+          </LayoutGroup>
+          <LayoutGroup Id="Results_Group" Direction="Vertical" RelativeSize="83.11926605504587">
+            <LayoutItem Id="Results" RelativeSize="100" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="EMContainerDOInquiry_Results_ListView">
+      <Columns>
+        <ColumnInfo Id="CustomerName" SortIndex="-1" SortOrder="None" />
+      </Columns>
+    </ListView>
+    <DetailView Id="EMContainerDOInquiryResult_DetailView" AllowEdit="False" />
+    <DetailView Id="EMContainerInquiry_DetailView">
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="12.110091743119266">
+            <LayoutGroup Id="EMContainerInquiry" Direction="Horizontal" RelativeSize="100">
+              <LayoutGroup Id="Auto9707dfbd-25b4-4fb9-a536-d3b83bc4e586" ShowCaption="False" Caption="Auto9707dfbd-25b4-4fb9-a536-d3b83bc4e586(4)" Index="0" RelativeSize="49.8159509202454" IsNewNode="True">
+                <LayoutItem Id="DateFrom" ViewItem="DateFrom" Index="0" RelativeSize="51.515151515151516" IsNewNode="True" />
+                <LayoutItem Id="DateTo" ViewItem="DateTo" Index="1" RelativeSize="48.484848484848484" IsNewNode="True" />
+              </LayoutGroup>
+              <LayoutItem Id="Item1" Index="1" RelativeSize="50.1840490797546" IsNewNode="True" />
+              <LayoutItem Id="DateFrom" Removed="True" />
+              <LayoutItem Id="DateTo" Removed="True" />
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutGroup Id="Results_Group" Direction="Vertical" RelativeSize="87.88990825688073">
+            <LayoutItem Id="Results" RelativeSize="100" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="EMContainerInquiryResult_DetailView" AllowEdit="False" />
     <DetailView Id="GlobalItemInquiry_DetailView">
       <Items>
         <ActionContainerViewItem Id="GlobalButton" ActionContainer="ListView" Caption="GlobalButton" Orientation="Vertical" IsNewNode="True" />

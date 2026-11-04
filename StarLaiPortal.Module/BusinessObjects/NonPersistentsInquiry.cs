@@ -26,6 +26,7 @@ using System.Text;
 // 2026-06-29 - add print count - ver 1.0.30
 // 2026-07-06 - add Consolidated E-Invoice field - ver 1.0.30
 // 2026-09-07 - add new field and sales order details inquiry - ver 1.0.32
+// 2026-11-04 - add new EMC inquiry - ver 1.0.34
 
 namespace StarLaiPortal.Module.BusinessObjects
 {
@@ -6007,4 +6008,547 @@ namespace StarLaiPortal.Module.BusinessObjects
     }
     #endregion
     // End ver 1.0.32
+
+    // Start ver 1.0.34
+    #region EM Container Inquiry
+    [DomainComponent]
+    [NavigationItem("East Malaysia Container")]
+    [DefaultProperty("PortalNo")]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&Close", AppearanceItemType = "Action", TargetItems = "SaveAndClose", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideCancel", AppearanceItemType.Action, "True", TargetItems = "Cancel", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideResetViewSetting", AppearanceItemType.Action, "True", TargetItems = "ResetViewSettings", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideExport", AppearanceItemType.Action, "True", TargetItems = "Export", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideRefresh", AppearanceItemType.Action, "True", TargetItems = "Refresh", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+
+    [XafDisplayName("EM Container Inquiry (SP)")]
+    public class EMContainerInquiry
+    {
+        [Key(AutoGenerate = true), Browsable(false)]
+        public int Oid;
+
+        [XafDisplayName("Date From")]
+        [Index(0), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateFrom { get; set; }
+
+        [XafDisplayName("Date To")]
+        [Index(1), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateTo { get; set; }
+
+        public EMContainerInquiry()
+        {
+            _Results = new BindingList<EMContainerInquiryResult>();
+
+            DateTo = DateTime.Today;
+            DateFrom = DateTo.AddDays(-7);
+        }
+
+        private BindingList<EMContainerInquiryResult> _Results;
+
+        public BindingList<EMContainerInquiryResult> Results { get { return _Results; } }
+    }
+
+    [DomainComponent]
+    [NonPersistent]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [XafDisplayName("EM Container Inquiry Result")]
+    public class EMContainerInquiryResult
+    {
+        [DevExpress.ExpressApp.Data.Key, Browsable(false)]
+        public string PriKey;
+
+        [XafDisplayName("Doc Date")]
+        [Appearance("DocDate", Enabled = false)]
+        [Index(0)]
+        public DateTime DocDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Job No")]
+        [Appearance("JobNo", Enabled = false)]
+        [Index(3)]
+        public string JobNo
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Vessel Number")]
+        [Appearance("VesselNumber", Enabled = false)]
+        [Index(5)]
+        public string VesselNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Destination Port")]
+        [Appearance("DestinationPort", Enabled = false)]
+        [Index(8)]
+        public string DestinationPort
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Estimate Arrival Date")]
+        [Appearance("EstimateArrivalDate", Enabled = false)]
+        [Index(10)]
+        public DateTime EstimateArrivalDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Actual Arrival Date")]
+        [Appearance("ActualArrivalDate", Enabled = false)]
+        [Index(13)]
+        public DateTime ActualArrivalDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Sealing Date")]
+        [Appearance("SealingDate", Enabled = false)]
+        [Index(15)]
+        public DateTime SealingDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("CIPL Drafted")]
+        [Appearance("CIPLDrafted", Enabled = false)]
+        [Index(18)]
+        public DateTime CIPLDrafted
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Custom Doc Submitted")]
+        [Appearance("CustomDocSubmitted", Enabled = false)]
+        [Index(20)]
+        public DateTime CustomDocSubmitted
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Pull-Out Date")]
+        [Appearance("PullOutDate", Enabled = false)]
+        [Index(23)]
+        public DateTime PullOutDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Estimate Time Departure")]
+        [ModelDefault("DisplayFormat", "{0: dd/MM/yyyy hh:mm tt}")]
+        [Appearance("EstimateTimeDeparture", Enabled = false)]
+        [Index(25)]
+        public DateTime EstimateTimeDeparture
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Actual Time Arrival")]
+        [ModelDefault("DisplayFormat", "{0: dd/MM/yyyy hh:mm tt}")]
+        [Appearance("ActualTimeArrival", Enabled = false)]
+        [Index(28)]
+        public DateTime ActualTimeArrival
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Container Number")]
+        [Appearance("ContainerNumber", Enabled = false)]
+        [Index(30)]
+        public string ContainerNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Remark")]
+        [Appearance("Remark", Enabled = false)]
+        [Index(33)]
+        public string Remark
+        {
+            get; set;
+        }
+    }
+    #endregion
+
+    #region EM Container DO Inquiry
+    [DomainComponent]
+    [NavigationItem("East Malaysia Container")]
+    [DefaultProperty("PortalNo")]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&Close", AppearanceItemType = "Action", TargetItems = "SaveAndClose", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideCancel", AppearanceItemType.Action, "True", TargetItems = "Cancel", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideResetViewSetting", AppearanceItemType.Action, "True", TargetItems = "ResetViewSettings", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideExport", AppearanceItemType.Action, "True", TargetItems = "Export", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideRefresh", AppearanceItemType.Action, "True", TargetItems = "Refresh", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+
+    [XafDisplayName("EM Container DO Inquiry (SP)")]
+    public class EMContainerDOInquiry
+    {
+        [Key(AutoGenerate = true), Browsable(false)]
+        public int Oid;
+
+        [XafDisplayName("Date From")]
+        [Index(0), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateFrom { get; set; }
+
+        [XafDisplayName("Date To")]
+        [Index(1), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateTo { get; set; }
+
+        [XafDisplayName("Status")]
+        //[LookupEditorMode(LookupEditorMode.AllItems)]
+        [Index(2), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public InquiryViewStatus Status { get; set; }
+
+        [XafDisplayName("Customer")]
+        [Index(3), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string Customer { get; set; }
+
+        [XafDisplayName("EM Container No")]
+        [Index(4), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string EMContainerNo { get; set; }
+
+        [XafDisplayName("Portal SO")]
+        [Index(5), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string PortalSO { get; set; }
+
+        public EMContainerDOInquiry()
+        {
+            _Results = new BindingList<EMContainerDOInquiryResult>();
+
+            DateTo = DateTime.Today;
+            DateFrom = DateTo.AddMonths(-3);
+            Status = InquiryViewStatus.Draft;
+        }
+
+        private BindingList<EMContainerDOInquiryResult> _Results;
+
+        public BindingList<EMContainerDOInquiryResult> Results { get { return _Results; } }
+    }
+
+    [DomainComponent]
+    [NonPersistent]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [XafDisplayName("EM Container DO Inquiry Result")]
+    public class EMContainerDOInquiryResult
+    {
+        [DevExpress.ExpressApp.Data.Key, Browsable(false)]
+        public string PriKey;
+
+        [XafDisplayName("EM Container")]
+        [Appearance("EMContainer", Enabled = false)]
+        [Index(1)]
+        public string EMContainer
+        {
+            get; set;
+        }
+
+        [XafDisplayName("EM Cont Date")]
+        [Appearance("EMContDate", Enabled = false)]
+        [Index(3)]
+        public DateTime EMContDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("DO Number")]
+        [Appearance("DONumber", Enabled = false)]
+        [Index(5)]
+        public string DONumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Invoice Number")]
+        [Appearance("InvoiceNumber", Enabled = false)]
+        [Index(8)]
+        public string InvoiceNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Invoice Date")]
+        [Appearance("InvoiceDate", Enabled = false)]
+        [Index(10)]
+        public DateTime InvoiceDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Customer Code")]
+        [Appearance("CustomerCode", Enabled = false)]
+        [Index(13)]
+        public string CustomerCode
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Customer Name")]
+        [Appearance("CustomerName", Enabled = false)]
+        [Index(15)]
+        public string CustomerName
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Sales Order")]
+        [Appearance("SalesOrder", Enabled = false)]
+        [Index(18)]
+        public string SalesOrder
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Sales Order Date")]
+        [Appearance("SalesOrderDate", Enabled = false)]
+        [Index(20)]
+        public DateTime SalesOrderDate
+        {
+            get; set;
+        }
+    }
+    #endregion
+
+    #region EM Container DO Detail Inquiry
+    [DomainComponent]
+    [NavigationItem("East Malaysia Container")]
+    [DefaultProperty("PortalNo")]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&Close", AppearanceItemType = "Action", TargetItems = "SaveAndClose", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideCancel", AppearanceItemType.Action, "True", TargetItems = "Cancel", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideResetViewSetting", AppearanceItemType.Action, "True", TargetItems = "ResetViewSettings", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideExport", AppearanceItemType.Action, "True", TargetItems = "Export", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideRefresh", AppearanceItemType.Action, "True", TargetItems = "Refresh", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+
+    [XafDisplayName("EM Cont DO Detail Inquiry (SP)")]
+    public class EMContainerDODetailInquiry
+    {
+        [Key(AutoGenerate = true), Browsable(false)]
+        public int Oid;
+
+        [XafDisplayName("Date From")]
+        [Index(0), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateFrom { get; set; }
+
+        [XafDisplayName("Date To")]
+        [Index(1), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public DateTime DateTo { get; set; }
+
+        [XafDisplayName("Status")]
+        //[LookupEditorMode(LookupEditorMode.AllItems)]
+        [Index(2), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public InquiryViewStatus Status { get; set; }
+
+        [XafDisplayName("Customer")]
+        [Index(3), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string Customer { get; set; }
+
+        [XafDisplayName("EM Container No")]
+        [Index(4), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string EMContainerNo { get; set; }
+
+        [XafDisplayName("Portal SO")]
+        [Index(5), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string PortalSO { get; set; }
+
+        [XafDisplayName("Item Code")]
+        [Index(6), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(true)]
+        public string ItemCode { get; set; }
+
+        public EMContainerDODetailInquiry()
+        {
+            _Results = new BindingList<EMContainerDODetailInquiryResult>();
+
+            DateTo = DateTime.Today;
+            DateFrom = DateTo.AddMonths(-3);
+            Status = InquiryViewStatus.Draft;
+        }
+
+        private BindingList<EMContainerDODetailInquiryResult> _Results;
+
+        public BindingList<EMContainerDODetailInquiryResult> Results { get { return _Results; } }
+    }
+
+    [DomainComponent]
+    [NonPersistent]
+    [Appearance("HideNew", AppearanceItemType.Action, "True", TargetItems = "New", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideDelete", AppearanceItemType.Action, "True", TargetItems = "Delete", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideEdit", AppearanceItemType.Action, "True", TargetItems = "SwitchToEditMode; Edit", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideLink", AppearanceItemType.Action, "True", TargetItems = "Link", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideUnlink", AppearanceItemType.Action, "True", TargetItems = "Unlink", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave", AppearanceItemType.Action, "True", TargetItems = "Save", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideSave&New", AppearanceItemType.Action, "True", TargetItems = "SaveAndNew", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [Appearance("HideValidate", AppearanceItemType.Action, "True", TargetItems = "ShowAllContexts", Visibility = ViewItemVisibility.Hide, Context = "Any")]
+    [XafDisplayName("EM Container DO Detail Inquiry Result")]
+    public class EMContainerDODetailInquiryResult
+    {
+        [DevExpress.ExpressApp.Data.Key, Browsable(false)]
+        public string PriKey;
+
+        [XafDisplayName("EM Container")]
+        [Appearance("EMContainer", Enabled = false)]
+        [Index(1)]
+        public string EMContainer
+        {
+            get; set;
+        }
+
+        [XafDisplayName("EM Cont Date")]
+        [Appearance("EMContDate", Enabled = false)]
+        [Index(3)]
+        public DateTime EMContDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("DO Number")]
+        [Appearance("DONumber", Enabled = false)]
+        [Index(5)]
+        public string DONumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Invoice Number")]
+        [Appearance("InvoiceNumber", Enabled = false)]
+        [Index(8)]
+        public string InvoiceNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Invoice Date")]
+        [Appearance("InvoiceDate", Enabled = false)]
+        [Index(10)]
+        public DateTime InvoiceDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Customer Code")]
+        [Appearance("CustomerCode", Enabled = false)]
+        [Index(13)]
+        public string CustomerCode
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Customer Name")]
+        [Appearance("CustomerName", Enabled = false)]
+        [Index(15)]
+        public string CustomerName
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Sales Order")]
+        [Appearance("SalesOrder", Enabled = false)]
+        [Index(18)]
+        public string SalesOrder
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Sales Order Date")]
+        [Appearance("SalesOrderDate", Enabled = false)]
+        [Index(20)]
+        public DateTime SalesOrderDate
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Item Code")]
+        [Appearance("ItemCode", Enabled = false)]
+        [Index(23)]
+        public string ItemCode
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Item Description")]
+        [Appearance("ItemDescription", Enabled = false)]
+        [Index(25)]
+        public string ItemDescription
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Open Qty")]
+        [DbType("numeric(18,6)")]
+        [ModelDefault("DisplayFormat", "{0:n2}")]
+        [Appearance("OpenQty", Enabled = false)]
+        [Index(28)]
+        public decimal OpenQty
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Loaded Qty")]
+        [DbType("numeric(18,6)")]
+        [ModelDefault("DisplayFormat", "{0:n2}")]
+        [Appearance("LoadedQty", Enabled = false)]
+        [Index(30)]
+        public decimal LoadedQty
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Variance Qty")]
+        [DbType("numeric(18,6)")]
+        [ModelDefault("DisplayFormat", "{0:n2}")]
+        [Appearance("VarianceQty", Enabled = false)]
+        [Index(33)]
+        public decimal VarianceQty
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Whse")]
+        [Appearance("Whse", Enabled = false)]
+        [Index(35)]
+        public string Whse
+        {
+            get; set;
+        }
+    }
+    #endregion
+    // End ver 1.0.34
 }

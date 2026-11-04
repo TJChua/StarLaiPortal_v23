@@ -43,6 +43,9 @@ using StarLaiPortal.Module.BusinessObjects.Container_Tracking;
 using System.Collections;
 using DevExpress.XtraGrid.Blending;
 using StarLaiPortal.Module.BusinessObjects.Sales_Quotation;
+using CrystalDecisions.Shared.Json;
+using DevExpress.Web.Internal;
+using Newtonsoft.Json;
 
 // 2023-09-14 - add filter into inquiry - ver 1.0.9
 // 2023-10-16 - sales order inquiry add "All" option for filter and view button - ver 1.0.11
@@ -60,6 +63,7 @@ using StarLaiPortal.Module.BusinessObjects.Sales_Quotation;
 // 2026-06-29 - Purchase Return Inquiry add print count - ver 1.0.30
 // 2026-07-06 - add Consolidated E-Invoice field - ver 1.0.30
 // 2026-09-07 - add new field and sales order details inquiry - ver 1.0.32
+// 2026-11-04 - add new EMC inquiry - ver 1.0.34
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -643,6 +647,32 @@ namespace StarLaiPortal.Module.Controllers
                 }
             }
             // End ver 1.0.32
+
+            // Start ver 1.0.34
+            if (typeof(EMContainerInquiry).IsAssignableFrom(View.ObjectTypeInfo.Type))
+            {
+                if (View.ObjectTypeInfo.Type == typeof(EMContainerInquiry))
+                {
+                    this.InquirySearch.Active.SetItemValue("Enabled", true);
+                }
+            }
+
+            if (typeof(EMContainerDOInquiry).IsAssignableFrom(View.ObjectTypeInfo.Type))
+            {
+                if (View.ObjectTypeInfo.Type == typeof(EMContainerDOInquiry))
+                {
+                    this.InquirySearch.Active.SetItemValue("Enabled", true);
+                }
+            }
+
+            if (typeof(EMContainerDODetailInquiry).IsAssignableFrom(View.ObjectTypeInfo.Type))
+            {
+                if (View.ObjectTypeInfo.Type == typeof(EMContainerDODetailInquiry))
+                {
+                    this.InquirySearch.Active.SetItemValue("Enabled", true);
+                }
+            }
+            // End ver 1.0.34
         }
         protected override void OnViewControlsCreated()
         {
@@ -972,6 +1002,10 @@ namespace StarLaiPortal.Module.Controllers
         // Start ver 1.0.15
         private void InquirySearch_Execute(object sender, SimpleActionExecuteEventArgs e)
         {
+            // Start ver 1.0.34
+            object jsonObject = new { };
+            // End ver 1.0.34
+
             if (View.ObjectTypeInfo.Type == typeof(SalesQuotationInquiry))
             {
                 SalesQuotationInquiry currObject = (SalesQuotationInquiry)e.CurrentObject;
@@ -990,6 +1024,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1062,6 +1099,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1135,9 +1175,12 @@ namespace StarLaiPortal.Module.Controllers
                     // End ver 1.0.24
                     // Start ver 1.0.29
                     new OperandValue(PortalSO), new OperandValue(PortalPL), new OperandValue("")
-                     // Start ver 1.0.32
-                     , new OperandValue("")
+                    // Start ver 1.0.32
+                    , new OperandValue("")
                     // End ver 1.0.32
+                    // Start ver 1.0.34
+                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    // End ver 1.0.34
                     );
                     // End ver 1.0.29
 
@@ -1219,6 +1262,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1286,6 +1332,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1351,6 +1400,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1420,6 +1472,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1501,6 +1556,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1575,6 +1633,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1654,6 +1715,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1732,6 +1796,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1815,6 +1882,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1897,6 +1967,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -1976,6 +2049,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -2059,6 +2135,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -2132,6 +2211,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -2210,6 +2292,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -2260,6 +2345,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
                      // End ver 1.0.29
 
@@ -2391,6 +2479,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
 
                 if (sprocData.ResultSet.Count() > 0)
@@ -2462,9 +2553,12 @@ namespace StarLaiPortal.Module.Controllers
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("OpenPickListInquiry"),
                     new OperandValue(""), new OperandValue(""), new OperandValue(""),
                     new OperandValue(PortalSO), new OperandValue(PortalPL), new OperandValue("")
-                     // Start ver 1.0.32
-                     , new OperandValue("")
+                    // Start ver 1.0.32
+                    , new OperandValue("")
                     // End ver 1.0.32
+                    // Start ver 1.0.34
+                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    // End ver 1.0.34
                     );
 
                 if (sprocData.ResultSet.Count() > 0)
@@ -2534,9 +2628,12 @@ namespace StarLaiPortal.Module.Controllers
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("PickListInquiry"),
                     new OperandValue(""), new OperandValue(""), new OperandValue(""),
                     new OperandValue(PortalSO), new OperandValue(PortalPL), new OperandValue("")
-                     // Start ver 1.0.32
-                     , new OperandValue("")
+                    // Start ver 1.0.32
+                    , new OperandValue("")
                     // End ver 1.0.32
+                    // Start ver 1.0.34
+                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    // End ver 1.0.34
                     );
 
                 if (sprocData.ResultSet.Count() > 0)
@@ -2607,6 +2704,9 @@ namespace StarLaiPortal.Module.Controllers
                      // Start ver 1.0.32
                      , new OperandValue("")
                      // End ver 1.0.32
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
                      );
 
                 if (sprocData.ResultSet.Count() > 0)
@@ -2698,7 +2798,11 @@ namespace StarLaiPortal.Module.Controllers
                     new OperandValue(currObject.DateFrom.Date),
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("SalesOrderDetailsInquiry"),
                      new OperandValue(ItemCode), new OperandValue(LegacyItemCode), new OperandValue(""),
-                     new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer));
+                     new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer)
+                     // Start ver 1.0.34
+                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     // End ver 1.0.34
+                     );
 
                 if (sprocData.ResultSet.Count() > 0)
                 {
@@ -2749,6 +2853,199 @@ namespace StarLaiPortal.Module.Controllers
                 persistentObjectSpace.Dispose();
             }
             // End ver 1.0.32
+
+            // Start ver 1.0.34
+            if (View.ObjectTypeInfo.Type == typeof(EMContainerInquiry))
+            {
+                EMContainerInquiry currObject = (EMContainerInquiry)e.CurrentObject;
+                currObject.Results.Clear();
+
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
+                    new OperandValue(currObject.DateFrom.Date),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(""), new OperandValue("EMContainerInquiry"),
+                     new OperandValue(""), new OperandValue(""), new OperandValue(""),
+                     new OperandValue(""), new OperandValue(""), new OperandValue(""), new OperandValue(""),
+                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+
+                if (sprocData.ResultSet.Count() > 0)
+                {
+                    if (sprocData.ResultSet[0].Rows.Count() > 0)
+                    {
+                        foreach (SelectStatementResultRow row in sprocData.ResultSet[0].Rows)
+                        {
+                            EMContainerInquiryResult result = new EMContainerInquiryResult();
+
+                            result.PriKey = row.Values[0].ToString();
+                            result.DocDate = DateTime.Parse(row.Values[1].ToString());
+                            result.JobNo = row.Values[2].ToString();
+                            result.VesselNumber = row.Values[3].ToString();
+                            result.DestinationPort = row.Values[4].ToString();
+                            result.EstimateArrivalDate = DateTime.Parse(row.Values[5].ToString());
+                            result.ActualArrivalDate = DateTime.Parse(row.Values[6].ToString());
+                            result.SealingDate = DateTime.Parse(row.Values[7].ToString());
+                            result.CIPLDrafted = DateTime.Parse(row.Values[8].ToString());
+                            result.CustomDocSubmitted = DateTime.Parse(row.Values[9].ToString());
+                            result.PullOutDate = DateTime.Parse(row.Values[10].ToString());
+                            result.EstimateTimeDeparture = DateTime.Parse(row.Values[11].ToString());
+                            result.ActualTimeArrival = DateTime.Parse(row.Values[12].ToString());
+                            result.ContainerNumber = row.Values[13].ToString();
+                            result.Remark = row.Values[14].ToString();
+
+                            currObject.Results.Add(result);
+                        }
+                    }
+                }
+
+                ObjectSpace.Refresh();
+                View.Refresh();
+
+                persistentObjectSpace.Session.DropIdentityMap();
+                persistentObjectSpace.Dispose();
+            }
+
+            if (View.ObjectTypeInfo.Type == typeof(EMContainerDOInquiry))
+            {
+                EMContainerDOInquiry currObject = (EMContainerDOInquiry)e.CurrentObject;
+                currObject.Results.Clear();
+
+                string PortalSO = "";
+                string Customer = "";
+
+                if (!string.IsNullOrEmpty(currObject.EMContainerNo))
+                {
+                    jsonObject = new
+                    {
+                        EMContainerNo = currObject.EMContainerNo
+                    };
+                }
+
+                if (!string.IsNullOrEmpty(currObject.PortalSO))
+                {
+                    PortalSO = currObject.PortalSO;
+                }
+
+                if (!string.IsNullOrEmpty(currObject.Customer))
+                {
+                    Customer = currObject.Customer;
+                }
+
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
+                    new OperandValue(currObject.DateFrom.Date),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDOInquiry"),
+                     new OperandValue(""), new OperandValue(""), new OperandValue(""),
+                     new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
+                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+
+                if (sprocData.ResultSet.Count() > 0)
+                {
+                    if (sprocData.ResultSet[0].Rows.Count() > 0)
+                    {
+                        foreach (SelectStatementResultRow row in sprocData.ResultSet[0].Rows)
+                        {
+                            EMContainerDOInquiryResult result = new EMContainerDOInquiryResult();
+
+                            result.PriKey = row.Values[0].ToString();
+                            result.EMContainer = row.Values[1].ToString();
+                            result.EMContDate = DateTime.Parse(row.Values[2].ToString());
+                            result.DONumber = row.Values[3].ToString();
+                            result.InvoiceNumber = row.Values[4].ToString();
+                            result.InvoiceDate = DateTime.Parse(row.Values[5].ToString());
+                            result.CustomerCode = row.Values[6].ToString();
+                            result.CustomerName = row.Values[7].ToString();
+                            result.SalesOrder = row.Values[8].ToString();
+                            result.SalesOrderDate = DateTime.Parse(row.Values[9].ToString());
+
+                            currObject.Results.Add(result);
+                        }
+                    }
+                }
+
+                ObjectSpace.Refresh();
+                View.Refresh();
+
+                persistentObjectSpace.Session.DropIdentityMap();
+                persistentObjectSpace.Dispose();
+            }
+
+            if (View.ObjectTypeInfo.Type == typeof(EMContainerDODetailInquiry))
+            {
+                EMContainerDODetailInquiry currObject = (EMContainerDODetailInquiry)e.CurrentObject;
+                currObject.Results.Clear();
+
+                string PortalSO = "";
+                string Customer = "";
+                string ItemCode = "";
+
+                if (!string.IsNullOrEmpty(currObject.EMContainerNo))
+                {
+                    jsonObject = new
+                    {
+                        EMContainerNo = currObject.EMContainerNo
+                    };
+                }
+
+                if (!string.IsNullOrEmpty(currObject.PortalSO))
+                {
+                    PortalSO = currObject.PortalSO;
+                }
+
+                if (!string.IsNullOrEmpty(currObject.Customer))
+                {
+                    Customer = currObject.Customer;
+                }
+
+                if (!string.IsNullOrEmpty(currObject.ItemCode))
+                {
+                    ItemCode = currObject.ItemCode;
+                }
+
+                XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
+                    new OperandValue(currObject.DateFrom.Date),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDODetailInquiry"),
+                     new OperandValue(ItemCode), new OperandValue(""), new OperandValue(""),
+                     new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
+                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+
+                if (sprocData.ResultSet.Count() > 0)
+                {
+                    if (sprocData.ResultSet[0].Rows.Count() > 0)
+                    {
+                        foreach (SelectStatementResultRow row in sprocData.ResultSet[0].Rows)
+                        {
+                            EMContainerDODetailInquiryResult result = new EMContainerDODetailInquiryResult();
+
+                            result.PriKey = row.Values[0].ToString();
+                            result.EMContainer = row.Values[1].ToString();
+                            result.EMContDate = DateTime.Parse(row.Values[2].ToString());
+                            result.DONumber = row.Values[3].ToString();
+                            result.InvoiceNumber = row.Values[4].ToString();
+                            result.InvoiceDate = DateTime.Parse(row.Values[5].ToString());
+                            result.CustomerCode = row.Values[6].ToString();
+                            result.CustomerName = row.Values[7].ToString();
+                            result.SalesOrder = row.Values[8].ToString();
+                            result.SalesOrderDate = DateTime.Parse(row.Values[9].ToString());
+                            result.ItemCode = row.Values[10].ToString();
+                            result.ItemDescription = row.Values[11].ToString();
+                            result.OpenQty = decimal.Parse(row.Values[12].ToString());
+                            result.LoadedQty = decimal.Parse(row.Values[13].ToString());
+                            result.VarianceQty = decimal.Parse(row.Values[14].ToString());
+                            result.Whse = row.Values[15].ToString();
+
+                            currObject.Results.Add(result);
+                        }
+                    }
+                }
+
+                ObjectSpace.Refresh();
+                View.Refresh();
+
+                persistentObjectSpace.Session.DropIdentityMap();
+                persistentObjectSpace.Dispose();
+            }
+            // End ver 1.0.34
         }
 
         private void PrintDOInquiry_Execute(object sender, SimpleActionExecuteEventArgs e)
