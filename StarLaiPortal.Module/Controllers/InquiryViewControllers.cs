@@ -46,6 +46,7 @@ using StarLaiPortal.Module.BusinessObjects.Sales_Quotation;
 using CrystalDecisions.Shared.Json;
 using DevExpress.Web.Internal;
 using Newtonsoft.Json;
+using System.Dynamic;
 
 // 2023-09-14 - add filter into inquiry - ver 1.0.9
 // 2023-10-16 - sales order inquiry add "All" option for filter and view button - ver 1.0.11
@@ -1003,7 +1004,8 @@ namespace StarLaiPortal.Module.Controllers
         private void InquirySearch_Execute(object sender, SimpleActionExecuteEventArgs e)
         {
             // Start ver 1.0.34
-            object jsonObject = new { };
+            dynamic jsonObject = new ExpandoObject();
+            string JSONInfo = "";
             // End ver 1.0.34
 
             if (View.ObjectTypeInfo.Type == typeof(SalesQuotationInquiry))
@@ -1025,7 +1027,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1100,7 +1102,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1179,7 +1181,7 @@ namespace StarLaiPortal.Module.Controllers
                     , new OperandValue("")
                     // End ver 1.0.32
                     // Start ver 1.0.34
-                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    , new OperandValue(JSONInfo)
                     // End ver 1.0.34
                     );
                     // End ver 1.0.29
@@ -1263,7 +1265,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1333,7 +1335,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1401,7 +1403,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1473,7 +1475,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1557,7 +1559,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1634,7 +1636,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1716,7 +1718,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1797,7 +1799,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1883,7 +1885,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -1968,7 +1970,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2050,7 +2052,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2136,7 +2138,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2212,7 +2214,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2293,7 +2295,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2346,7 +2348,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
                      // End ver 1.0.29
@@ -2480,7 +2482,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
 
@@ -2557,7 +2559,7 @@ namespace StarLaiPortal.Module.Controllers
                     , new OperandValue("")
                     // End ver 1.0.32
                     // Start ver 1.0.34
-                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    , new OperandValue(JSONInfo)
                     // End ver 1.0.34
                     );
 
@@ -2632,7 +2634,7 @@ namespace StarLaiPortal.Module.Controllers
                     , new OperandValue("")
                     // End ver 1.0.32
                     // Start ver 1.0.34
-                    , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                    , new OperandValue(JSONInfo)
                     // End ver 1.0.34
                     );
 
@@ -2705,7 +2707,7 @@ namespace StarLaiPortal.Module.Controllers
                      , new OperandValue("")
                      // End ver 1.0.32
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
 
@@ -2800,7 +2802,7 @@ namespace StarLaiPortal.Module.Controllers
                      new OperandValue(ItemCode), new OperandValue(LegacyItemCode), new OperandValue(""),
                      new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer)
                      // Start ver 1.0.34
-                     , new OperandValue(JsonConvert.SerializeObject(jsonObject))
+                     , new OperandValue(JSONInfo)
                      // End ver 1.0.34
                      );
 
@@ -2866,7 +2868,7 @@ namespace StarLaiPortal.Module.Controllers
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(""), new OperandValue("EMContainerInquiry"),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""), new OperandValue(""),
-                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+                     new OperandValue(JSONInfo));
 
                 if (sprocData.ResultSet.Count() > 0)
                 {
@@ -2914,10 +2916,7 @@ namespace StarLaiPortal.Module.Controllers
 
                 if (!string.IsNullOrEmpty(currObject.EMContainerNo))
                 {
-                    jsonObject = new
-                    {
-                        EMContainerNo = currObject.EMContainerNo
-                    };
+                    jsonObject.EMContainerNo = currObject.EMContainerNo;
                 }
 
                 if (!string.IsNullOrEmpty(currObject.PortalSO))
@@ -2930,13 +2929,20 @@ namespace StarLaiPortal.Module.Controllers
                     Customer = currObject.Customer;
                 }
 
+                var dictionary = (IDictionary<string, object>)jsonObject;
+
+                if (dictionary.Count > 0)
+                {
+                    JSONInfo = JsonConvert.SerializeObject(jsonObject);
+                }
+
                 XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
                 SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
                     new OperandValue(currObject.DateFrom.Date),
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDOInquiry"),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""),
                      new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
-                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+                     new OperandValue(JSONInfo));
 
                 if (sprocData.ResultSet.Count() > 0)
                 {
@@ -2980,10 +2986,7 @@ namespace StarLaiPortal.Module.Controllers
 
                 if (!string.IsNullOrEmpty(currObject.EMContainerNo))
                 {
-                    jsonObject = new
-                    {
-                        EMContainerNo = currObject.EMContainerNo
-                    };
+                    jsonObject.EMContainerNo = currObject.EMContainerNo;
                 }
 
                 if (!string.IsNullOrEmpty(currObject.PortalSO))
@@ -3001,13 +3004,20 @@ namespace StarLaiPortal.Module.Controllers
                     ItemCode = currObject.ItemCode;
                 }
 
+                var dictionary = (IDictionary<string, object>)jsonObject;
+
+                if (dictionary.Count > 0)
+                {
+                    JSONInfo = JsonConvert.SerializeObject(jsonObject);
+                }
+
                 XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
                 SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
                     new OperandValue(currObject.DateFrom.Date),
                     new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDODetailInquiry"),
                      new OperandValue(ItemCode), new OperandValue(""), new OperandValue(""),
                      new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
-                     new OperandValue(JsonConvert.SerializeObject(jsonObject)));
+                     new OperandValue(JSONInfo));
 
                 if (sprocData.ResultSet.Count() > 0)
                 {
