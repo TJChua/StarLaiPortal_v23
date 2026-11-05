@@ -6266,18 +6266,34 @@ namespace StarLaiPortal.Module.BusinessObjects
         [DevExpress.ExpressApp.Data.Key, Browsable(false)]
         public string PriKey;
 
-        [XafDisplayName("EM Container")]
-        [Appearance("EMContainer", Enabled = false)]
-        [Index(1)]
-        public string EMContainer
+        [XafDisplayName("EM Cont Date")]
+        [Appearance("EMContDate", Enabled = false)]
+        [Index(0)]
+        public DateTime EMContDate
         {
             get; set;
         }
 
-        [XafDisplayName("EM Cont Date")]
-        [Appearance("EMContDate", Enabled = false)]
+        [XafDisplayName("Job No")]
+        [Appearance("JobNo", Enabled = false)]
+        [Index(1)]
+        public string JobNo
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Vessel Number")]
+        [Appearance("VesselNumber", Enabled = false)]
+        [Index(2)]
+        public string VesselNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("EM Container")]
+        [Appearance("EMContainer", Enabled = false)]
         [Index(3)]
-        public DateTime EMContDate
+        public string EMContainer
         {
             get; set;
         }
@@ -6423,18 +6439,34 @@ namespace StarLaiPortal.Module.BusinessObjects
         [DevExpress.ExpressApp.Data.Key, Browsable(false)]
         public string PriKey;
 
-        [XafDisplayName("EM Container")]
-        [Appearance("EMContainer", Enabled = false)]
-        [Index(1)]
-        public string EMContainer
+        [XafDisplayName("EM Cont Date")]
+        [Appearance("EMContDate", Enabled = false)]
+        [Index(0)]
+        public DateTime EMContDate
         {
             get; set;
         }
 
-        [XafDisplayName("EM Cont Date")]
-        [Appearance("EMContDate", Enabled = false)]
+        [XafDisplayName("Job No")]
+        [Appearance("JobNo", Enabled = false)]
+        [Index(1)]
+        public string JobNo
+        {
+            get; set;
+        }
+
+        [XafDisplayName("Vessel Number")]
+        [Appearance("VesselNumber", Enabled = false)]
+        [Index(2)]
+        public string VesselNumber
+        {
+            get; set;
+        }
+
+        [XafDisplayName("EM Container")]
+        [Appearance("EMContainer", Enabled = false)]
         [Index(3)]
-        public DateTime EMContDate
+        public string EMContainer
         {
             get; set;
         }

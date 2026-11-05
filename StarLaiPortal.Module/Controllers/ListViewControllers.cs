@@ -63,6 +63,7 @@ using StarLaiPortal.Module.BusinessObjects.Stock_Count_Inquiry;
 // 2026-03-02 - Hide Export by different role group by module - ver 1.0.27
 // 2026-09-07 - Export add new module - ver 1.0.32
 // 2026-09-18 - Add EM Container module - ver 1.0.33
+// 2026-11-05 - Fix export bug - ver 1.0.34
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -264,6 +265,11 @@ namespace StarLaiPortal.Module.Controllers
             ExportController exportController = Frame.GetController<ExportController>();
             if (exportController != null)
             {
+                // Start ver 1.0.34
+                // Always show but when no set role it will hide
+                exportController.ExportAction.Active.SetItemValue("HideExportButtonInListView", true);
+                // End ver 1.0.34
+
                 // Dashboard
                 if (View.ObjectTypeInfo.Type == typeof(Dashboards) || View.ObjectTypeInfo.Type == typeof(DashboardsSales) || 
                     View.ObjectTypeInfo.Type == typeof(DashboardsPurchase) || View.ObjectTypeInfo.Type == typeof(DashboardsWarehouse))

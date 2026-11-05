@@ -1005,7 +1005,7 @@ namespace StarLaiPortal.Module.Controllers
         {
             // Start ver 1.0.34
             dynamic jsonObject = new ExpandoObject();
-            string JSONInfo = "";
+            string JSONInfo = "{}";
             // End ver 1.0.34
 
             if (View.ObjectTypeInfo.Type == typeof(SalesQuotationInquiry))
@@ -2865,7 +2865,7 @@ namespace StarLaiPortal.Module.Controllers
                 XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
                 SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
                     new OperandValue(currObject.DateFrom.Date),
-                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(""), new OperandValue("EMContainerInquiry"),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(""), new OperandValue("EMCInquiry"),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""), new OperandValue(""),
                      new OperandValue(JSONInfo));
@@ -2879,18 +2879,45 @@ namespace StarLaiPortal.Module.Controllers
                             EMContainerInquiryResult result = new EMContainerInquiryResult();
 
                             result.PriKey = row.Values[0].ToString();
-                            result.DocDate = DateTime.Parse(row.Values[1].ToString());
+                            if (row.Values[1].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.DocDate = DateTime.Parse(row.Values[1].ToString());
+                            }
                             result.JobNo = row.Values[2].ToString();
                             result.VesselNumber = row.Values[3].ToString();
                             result.DestinationPort = row.Values[4].ToString();
-                            result.EstimateArrivalDate = DateTime.Parse(row.Values[5].ToString());
-                            result.ActualArrivalDate = DateTime.Parse(row.Values[6].ToString());
-                            result.SealingDate = DateTime.Parse(row.Values[7].ToString());
-                            result.CIPLDrafted = DateTime.Parse(row.Values[8].ToString());
-                            result.CustomDocSubmitted = DateTime.Parse(row.Values[9].ToString());
-                            result.PullOutDate = DateTime.Parse(row.Values[10].ToString());
-                            result.EstimateTimeDeparture = DateTime.Parse(row.Values[11].ToString());
-                            result.ActualTimeArrival = DateTime.Parse(row.Values[12].ToString());
+                            if (row.Values[5].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.EstimateArrivalDate = DateTime.Parse(row.Values[5].ToString());
+                            }
+                            if (row.Values[6].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.ActualArrivalDate = DateTime.Parse(row.Values[6].ToString());
+                            }
+                            if (row.Values[7].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.SealingDate = DateTime.Parse(row.Values[7].ToString());
+                            }
+                            if (row.Values[8].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.CIPLDrafted = DateTime.Parse(row.Values[8].ToString());
+                            }
+                            if (row.Values[9].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.CustomDocSubmitted = DateTime.Parse(row.Values[9].ToString());
+                            }
+                            if (row.Values[10].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.PullOutDate = DateTime.Parse(row.Values[10].ToString());
+                            }
+                            if (row.Values[11].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.EstimateTimeDeparture = DateTime.Parse(row.Values[11].ToString());
+                            }
+                            if (row.Values[12].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.ActualTimeArrival = DateTime.Parse(row.Values[12].ToString());
+                            }
                             result.ContainerNumber = row.Values[13].ToString();
                             result.Remark = row.Values[14].ToString();
 
@@ -2939,7 +2966,7 @@ namespace StarLaiPortal.Module.Controllers
                 XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
                 SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
                     new OperandValue(currObject.DateFrom.Date),
-                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDOInquiry"),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMCDOInquiry"),
                      new OperandValue(""), new OperandValue(""), new OperandValue(""),
                      new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
                      new OperandValue(JSONInfo));
@@ -2953,15 +2980,23 @@ namespace StarLaiPortal.Module.Controllers
                             EMContainerDOInquiryResult result = new EMContainerDOInquiryResult();
 
                             result.PriKey = row.Values[0].ToString();
-                            result.EMContainer = row.Values[1].ToString();
-                            result.EMContDate = DateTime.Parse(row.Values[2].ToString());
-                            result.DONumber = row.Values[3].ToString();
-                            result.InvoiceNumber = row.Values[4].ToString();
-                            result.InvoiceDate = DateTime.Parse(row.Values[5].ToString());
-                            result.CustomerCode = row.Values[6].ToString();
-                            result.CustomerName = row.Values[7].ToString();
-                            result.SalesOrder = row.Values[8].ToString();
-                            result.SalesOrderDate = DateTime.Parse(row.Values[9].ToString());
+                            result.EMContDate = DateTime.Parse(row.Values[1].ToString());
+                            result.JobNo = row.Values[2].ToString();
+                            result.VesselNumber = row.Values[3].ToString();
+                            result.EMContainer = row.Values[4].ToString();
+                            result.SalesOrder = row.Values[5].ToString();
+                            if (row.Values[6].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.SalesOrderDate = DateTime.Parse(row.Values[6].ToString());
+                            }
+                            result.DONumber = row.Values[7].ToString();
+                            result.InvoiceNumber = row.Values[8].ToString();
+                            if (row.Values[9].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.InvoiceDate = DateTime.Parse(row.Values[9].ToString());
+                            }
+                            result.CustomerCode = row.Values[10].ToString();
+                            result.CustomerName = row.Values[11].ToString();
 
                             currObject.Results.Add(result);
                         }
@@ -3014,7 +3049,7 @@ namespace StarLaiPortal.Module.Controllers
                 XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
                 SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetInquiryView",
                     new OperandValue(currObject.DateFrom.Date),
-                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMContainerDODetailInquiry"),
+                    new OperandValue(currObject.DateTo.AddDays(1).Date), new OperandValue(currObject.Status), new OperandValue("EMCDODetailInquiry"),
                      new OperandValue(ItemCode), new OperandValue(""), new OperandValue(""),
                      new OperandValue(PortalSO), new OperandValue(""), new OperandValue(""), new OperandValue(Customer),
                      new OperandValue(JSONInfo));
@@ -3028,21 +3063,29 @@ namespace StarLaiPortal.Module.Controllers
                             EMContainerDODetailInquiryResult result = new EMContainerDODetailInquiryResult();
 
                             result.PriKey = row.Values[0].ToString();
-                            result.EMContainer = row.Values[1].ToString();
-                            result.EMContDate = DateTime.Parse(row.Values[2].ToString());
-                            result.DONumber = row.Values[3].ToString();
-                            result.InvoiceNumber = row.Values[4].ToString();
-                            result.InvoiceDate = DateTime.Parse(row.Values[5].ToString());
-                            result.CustomerCode = row.Values[6].ToString();
-                            result.CustomerName = row.Values[7].ToString();
-                            result.SalesOrder = row.Values[8].ToString();
-                            result.SalesOrderDate = DateTime.Parse(row.Values[9].ToString());
-                            result.ItemCode = row.Values[10].ToString();
-                            result.ItemDescription = row.Values[11].ToString();
-                            result.OpenQty = decimal.Parse(row.Values[12].ToString());
-                            result.LoadedQty = decimal.Parse(row.Values[13].ToString());
-                            result.VarianceQty = decimal.Parse(row.Values[14].ToString());
-                            result.Whse = row.Values[15].ToString();
+                            result.EMContDate = DateTime.Parse(row.Values[1].ToString());
+                            result.JobNo = row.Values[2].ToString();
+                            result.VesselNumber = row.Values[3].ToString();
+                            result.EMContainer = row.Values[4].ToString();
+                            result.SalesOrder = row.Values[5].ToString();
+                            if (row.Values[6].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.SalesOrderDate = DateTime.Parse(row.Values[6].ToString());
+                            }
+                            result.DONumber = row.Values[7].ToString();
+                            result.InvoiceNumber = row.Values[8].ToString();
+                            if (row.Values[9].ToString() != "01/01/1900 12:00:00 AM")
+                            {
+                                result.InvoiceDate = DateTime.Parse(row.Values[9].ToString());
+                            }
+                            result.CustomerCode = row.Values[10].ToString();
+                            result.CustomerName = row.Values[11].ToString();
+                            result.ItemCode = row.Values[12].ToString();
+                            result.ItemDescription = row.Values[13].ToString();
+                            result.OpenQty = decimal.Parse(row.Values[14].ToString());
+                            result.LoadedQty = decimal.Parse(row.Values[15].ToString());
+                            result.VarianceQty = decimal.Parse(row.Values[16].ToString());
+                            result.Whse = row.Values[17].ToString();
 
                             currObject.Results.Add(result);
                         }

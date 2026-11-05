@@ -774,6 +774,7 @@
     <ListView Id="ARDownpaymentCancel_ListView" DataAccessMode="Client">
       <Columns>
         <ColumnInfo Id="SAPDocNum" Index="10" />
+        <ColumnInfo Id="Total" Index="10" />
         <ColumnInfo Id="Reference" Index="11" />
         <ColumnInfo Id="CancelDate" Index="12" />
       </Columns>
@@ -797,7 +798,9 @@
         <ColumnInfo Id="ContactPerson" PropertyName="ContactPerson" Index="5" IsNewNode="True" />
         <ColumnInfo Id="Status" PropertyName="Status" Index="6" IsNewNode="True" />
         <ColumnInfo Id="AppStatus" PropertyName="AppStatus" Index="7" IsNewNode="True" />
-        <ColumnInfo Id="SAPDocNum" PropertyName="SAPDocNum" Index="10" IsNewNode="True" />
+        <ColumnInfo Id="SAPDocNum" PropertyName="SAPDocNum" Index="8" IsNewNode="True" />
+        <ColumnInfo Id="TotalQty" PropertyName="TotalQty" Index="9" IsNewNode="True" />
+        <ColumnInfo Id="Total" PropertyName="Total" Index="10" IsNewNode="True" />
         <ColumnInfo Id="Reference" PropertyName="Reference" Index="11" IsNewNode="True" />
         <ColumnInfo Id="CancelDate" PropertyName="CancelDate" Index="12" IsNewNode="True" />
       </Columns>
@@ -4384,6 +4387,8 @@
         <ColumnInfo Id="CurrencyRate" PropertyName="CurrencyRate" Index="8" IsNewNode="True" />
         <ColumnInfo Id="Reference" PropertyName="Reference" Index="9" IsNewNode="True" />
         <ColumnInfo Id="GRPOCorrection" PropertyName="GRPOCorrection" Index="10" IsNewNode="True" />
+        <ColumnInfo Id="TotalQty" PropertyName="TotalQty" Index="11" IsNewNode="True" />
+        <ColumnInfo Id="Total" PropertyName="Total" Index="12" IsNewNode="True" />
       </Columns>
     </ListView>
     <ListView Id="PurchaseReturnRequests_PurchaseReturnRequestDetails_ListView" AllowEdit="True" />
@@ -6112,7 +6117,10 @@
         <ColumnInfo Id="PostingDate" PropertyName="PostingDate" Index="4" IsNewNode="True" />
         <ColumnInfo Id="Status" PropertyName="Status" Index="5" IsNewNode="True" />
         <ColumnInfo Id="AppStatus" PropertyName="AppStatus" Index="6" IsNewNode="True" />
-        <ColumnInfo Id="Reference" PropertyName="Reference" Index="9" IsNewNode="True" />
+        <ColumnInfo Id="SAPDocNum" PropertyName="SAPDocNum" Index="7" IsNewNode="True" />
+        <ColumnInfo Id="TotalQty" PropertyName="TotalQty" Index="8" IsNewNode="True" />
+        <ColumnInfo Id="Total" PropertyName="Total" Index="9" IsNewNode="True" />
+        <ColumnInfo Id="Reference" PropertyName="Reference" Index="10" IsNewNode="True" />
       </Columns>
     </ListView>
     <ListView Id="SalesRefundRequests_SalesRefundReqDetails_ListView" AllowEdit="True" />
@@ -6774,13 +6782,15 @@
     <ListView Id="SalesReturnRequests_ListView" DataAccessMode="Client">
       <Columns>
         <ColumnInfo Id="ReasonCode" Index="-1" />
+        <ColumnInfo Id="DocNum" SortIndex="-1" SortOrder="None" />
         <ColumnInfo Id="DocDate" Index="4" />
         <ColumnInfo Id="PostingDate" Index="5" />
         <ColumnInfo Id="Status" Index="6" />
         <ColumnInfo Id="AppStatus" Index="7" />
         <ColumnInfo Id="CurrencyRate" Index="8" />
-        <ColumnInfo Id="Reference" Index="11" />
-        <ColumnInfo Id="PaymentMethod" Index="12" />
+        <ColumnInfo Id="Reference" Index="9" />
+        <ColumnInfo Id="PaymentMethod" Index="10" />
+        <ColumnInfo Id="Total" SortIndex="0" SortOrder="Ascending" />
       </Columns>
     </ListView>
     <ListView Id="SalesReturnRequests_ListView_Approval" ClassName="StarLaiPortal.Module.BusinessObjects.Sales_Return.SalesReturnRequests" DataAccessMode="Client" Caption="Sales Return Request Approval" MasterDetailView="SalesReturnRequests_DetailView" DetailViewID="SalesReturnRequests_DetailView_Approval" IsNewNode="True">
@@ -6810,8 +6820,10 @@
         <ColumnInfo Id="Status" PropertyName="Status" Index="6" IsNewNode="True" />
         <ColumnInfo Id="AppStatus" PropertyName="AppStatus" Index="7" IsNewNode="True" />
         <ColumnInfo Id="CurrencyRate" PropertyName="CurrencyRate" Index="8" IsNewNode="True" />
-        <ColumnInfo Id="Reference" PropertyName="Reference" Index="11" IsNewNode="True" />
-        <ColumnInfo Id="PaymentMethod" PropertyName="PaymentMethod" Index="12" IsNewNode="True" />
+        <ColumnInfo Id="Reference" PropertyName="Reference" Index="9" IsNewNode="True" />
+        <ColumnInfo Id="PaymentMethod" PropertyName="PaymentMethod" Index="10" IsNewNode="True" />
+        <ColumnInfo Id="TotalQty" PropertyName="TotalQty" Index="11" IsNewNode="True" />
+        <ColumnInfo Id="Total" PropertyName="Total" Index="12" IsNewNode="True" />
       </Columns>
     </ListView>
     <ListView Id="SalesReturnRequests_LookupListView" DetailViewID="SalesReturnRequests_DetailView" />
