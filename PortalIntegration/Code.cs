@@ -8277,6 +8277,11 @@ namespace PortalIntegration
                                     oDoc.Series = int.Parse(series.Series);
                                 }
                             }
+
+                            if (so.ContactPerson != null)
+                            {
+                                oDoc.Lines.SalesPersonCode = so.ContactPerson.SlpCode;
+                            }
                         }
                     }
 
