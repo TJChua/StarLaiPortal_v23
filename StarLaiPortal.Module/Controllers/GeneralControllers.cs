@@ -40,16 +40,17 @@ using System.Net.Mail;
 using System.Runtime.InteropServices;
 using System.Text;
 
-// 2023-04-09 fix speed issue ver 1.0.8.1
-// 2023-09-25 bring SO remark to DO ver 1.0.10
-// 2023-09-25 add warehouse field ver 1.0.10
-// 2023-09-25 update asn coptytoqty ver 1.0.10
-// 2023-10-19 write txt log ver 1.0.11
-// 2023-12-04 add outstanding qty ver 1.0.13
-// 2024-04-04 add generateinstock ver 1.0.15
-// 2024-06-12 e-invoice - ver 1.0.18
-// 2025-04-03 Consolidate same SO but different packing - ver 1.0.22
-// 2025-07-11 Fix generate Doc num for SO - ver 1.0.23
+// 2023-04-09 - fix speed issue ver 1.0.8.1
+// 2023-09-25 - bring SO remark to DO ver 1.0.10
+// 2023-09-25 - add warehouse field ver 1.0.10
+// 2023-09-25 - update asn coptytoqty ver 1.0.10
+// 2023-10-19 - write txt log ver 1.0.11
+// 2023-12-04 - add outstanding qty ver 1.0.13
+// 2024-04-04 - add generateinstock ver 1.0.15
+// 2024-06-12 - e-invoice - ver 1.0.18
+// 2025-04-03 - Consolidate same SO but different packing - ver 1.0.22
+// 2025-07-11 - Fix generate Doc num for SO - ver 1.0.23
+// 2026-11-25 - fix auto create DO - ver 1.0.34
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -1099,7 +1100,9 @@ namespace StarLaiPortal.Module.Controllers
                         SqlCommand cmd = new SqlCommand(gettobin, conn);
                         SqlDataReader reader = cmd.ExecuteReader();
 
-                        PackList newpack = packos.CreateObject<PackList>();
+                        // Start ver 1.0.34
+                        //PackList newpack = packos.CreateObject<PackList>();
+                        // End ver 1.0.34
 
                         Load newload = loados.CreateObject<Load>();
 
@@ -1122,6 +1125,10 @@ namespace StarLaiPortal.Module.Controllers
 
                         while (reader.Read())
                         {
+                            // Start ver 1.0.34
+                            PackList newpack = packos.CreateObject<PackList>();
+                            // End ver 1.0.34
+
                             newpack.DocNum = GenerateDocNum(DocTypeList.PAL, packos, TransferType.NA, 0, docprefix);
 
                             newpack.PackingLocation = newpack.Session.GetObjectByKey<vwBin>(reader.GetString(0));
@@ -1393,9 +1400,15 @@ namespace StarLaiPortal.Module.Controllers
 
                                 foreach (LoadDetails dtlload in newload.LoadDetails)
                                 {
+                                    // Start ver 1.0.34
                                     //PackList pl = os.FindObject<PackList>(CriteriaOperator.Parse("DocNum = ?", dtlload.PackList));
+                                    PackList pack = deliveryos.FindObject<PackList>(CriteriaOperator.Parse("DocNum = ?", dtlload.PackList));
+                                    // End ver 1.0.34
                                     string picklistdone = null;
-                                    foreach (PackListDetails dtlpack in newpack.PackListDetails)
+                                    // Start ver 1.0.34
+                                    //foreach (PackListDetails dtlpack in newpack.PackListDetails)
+                                    foreach (PackListDetails dtlpack in pack.PackListDetails)
+                                    // End ver 1.0.34
                                     {
                                         if (dtlpack.Quantity > 0)
                                         {
