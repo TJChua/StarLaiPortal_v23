@@ -19,6 +19,7 @@ using StarLaiPortal.Module.BusinessObjects.Warehouse_Transfer;
 using System;
 using System.Collections.Generic;
 using System.Configuration;
+using System.Data;
 using System.Data.SqlClient;
 using System.Linq;
 using System.Text;
@@ -26,6 +27,7 @@ using System.Web;
 
 // 2023-09-25 - add stock balance checking - ver 1.0.10
 // 2026-06-29 - submit button change to action button - ver 1.0.30
+// 2026-12-01 - add stock control validation - ver 1.0.34
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -339,40 +341,97 @@ namespace StarLaiPortal.Module.Controllers
         {
             WarehouseTransfers selectedObject = (WarehouseTransfers)e.CurrentObject;
 
-            // Start ver 1.0.10
-            foreach (WarehouseTransferDetails dtl in selectedObject.WarehouseTransferDetails)
+            // Start ver 1.0.34
+            SqlConnection conn = new SqlConnection(genCon.getConnectionString());
+            if (selectedObject.FromWarehouse.WarehouseCode != selectedObject.ToWarehouse.WarehouseCode)
             {
-                // Start ver 1.0.14
-                if (selectedObject.FromWarehouse.WarehouseCode != selectedObject.ToWarehouse.WarehouseCode)
+                string getnostock = "SELECT 1 " +
+                         "FROM ( " +
+                         "SELECT T0.Itemcode, T0.FromWarehouse, SUM(T0.Quantity) AS [Quantity] " +
+                         "FROM WarehouseTransferDetails T0 " +
+                         "WHERE T0.WarehouseTransfers = " + selectedObject.Oid + " AND T0.GCRecord IS NULL " +
+                         "GROUP BY T0.Itemcode, T0.FromWarehouse " +
+                         ") T0 " +
+                         "LEFT JOIN vwStockBalance T1 on T0.ItemCode = T1.ItemCode COLLATE DATABASE_DEFAULT " +
+                         "AND T0.FromWarehouse = T1.WhsCode COLLATE DATABASE_DEFAULT " +
+                         "WHERE ISNULL(T0.Quantity, 0) > ISNULL(T1.InStock, 0) ";
+                if (conn.State == ConnectionState.Open)
                 {
-                    // End ver 1.0.14
-                    vwStockBalance available = ObjectSpace.FindObject<vwStockBalance>(CriteriaOperator.Parse("ItemCode = ? and WhsCode = ?",
-                   dtl.ItemCode, selectedObject.FromWarehouse.WarehouseCode));
-
-                    if (available != null)
-                    {
-                        if (available.InStock < (double)dtl.Quantity)
-                        {
-                            showMsg("Error", "Insufficient onhand quantity.", InformationType.Error);
-                            return;
-                        }
-                    }
-                    else
-                    {
-                        showMsg("Error", "Insufficient onhand quantity.", InformationType.Error);
-                        return;
-                    }
-                    // Start ver 1.0.14
+                    conn.Close();
                 }
-                // End ver 1.0.14
+                conn.Open();
+                SqlCommand cmdnostock = new SqlCommand(getnostock, conn);
+                SqlDataReader readernostock = cmdnostock.ExecuteReader();
+                while (readernostock.Read())
+                {
+                    showMsg("Error", "Insufficient onhand quantity.", InformationType.Error);
+                    return;
+                }
+                cmdnostock.Dispose();
+                conn.Close();
             }
-            // End ver 1.0.10
 
-            if (selectedObject.IsValid2 == true)
+            string getbinnostock = "SELECT 1  " +
+                "FROM ( " +
+                "SELECT T0.Itemcode, T0.FromWarehouse, T0.FromBin, SUM(T0.Quantity) AS[Quantity] " +
+                "FROM WarehouseTransferDetails T0 " +
+                "WHERE T0.WarehouseTransfers = " + selectedObject.Oid + " AND T0.GCRecord IS NULL AND T0.FromBin is not null " +
+                "GROUP BY T0.Itemcode, T0.FromWarehouse, T0.FromBin " +
+                ") T0 " +
+                "LEFT JOIN vwBinStockBalance T1 on T0.ItemCode = T1.ItemCode COLLATE DATABASE_DEFAULT " +
+                 "AND T0.FromWarehouse = T1.Warehouse COLLATE DATABASE_DEFAULT " +
+                 "AND T0.FromBin = T1.BinCode COLLATE DATABASE_DEFAULT " +
+                 "WHERE ISNULL(T0.Quantity, 0) > ISNULL(T1.InStock, 0) ";
+            if (conn.State == ConnectionState.Open)
+            {
+                conn.Close();
+            }
+            conn.Open();
+            SqlCommand cmdbinnostock = new SqlCommand(getbinnostock, conn);
+            SqlDataReader readerbinnostock = cmdbinnostock.ExecuteReader();
+            while (readerbinnostock.Read())
             {
                 showMsg("Error", "Bin not enough stock.", InformationType.Error);
                 return;
             }
+            cmdbinnostock.Dispose();
+            conn.Close();
+
+            //// Start ver 1.0.10
+            //foreach (WarehouseTransferDetails dtl in selectedObject.WarehouseTransferDetails)
+            //{
+            //    // Start ver 1.0.14
+            //    if (selectedObject.FromWarehouse.WarehouseCode != selectedObject.ToWarehouse.WarehouseCode)
+            //    {
+            //        // End ver 1.0.14
+            //        vwStockBalance available = ObjectSpace.FindObject<vwStockBalance>(CriteriaOperator.Parse("ItemCode = ? and WhsCode = ?",
+            //       dtl.ItemCode, selectedObject.FromWarehouse.WarehouseCode));
+
+            //        if (available != null)
+            //        {
+            //            if (available.InStock < (double)dtl.Quantity)
+            //            {
+            //                showMsg("Error", "Insufficient onhand quantity.", InformationType.Error);
+            //                return;
+            //            }
+            //        }
+            //        else
+            //        {
+            //            showMsg("Error", "Insufficient onhand quantity.", InformationType.Error);
+            //            return;
+            //        }
+            //        // Start ver 1.0.14
+            //    }
+            //    // End ver 1.0.14
+            //}
+            //// End ver 1.0.10
+
+            //if (selectedObject.IsValid2 == true)
+            //{
+            //    showMsg("Error", "Bin not enough stock.", InformationType.Error);
+            //    return;
+            //}
+            // End ver 1.0.34
 
             if (selectedObject.IsValid3 == true)
             {

@@ -14,7 +14,7 @@ using System.ComponentModel;
 using System.Linq;
 using System.Text;
 
-// 2023-09-11 not allow delete item ver 1.0.10
+// 2023-09-11 - not allow delete item - ver 1.0.10
 
 namespace StarLaiPortal.Module.BusinessObjects.Warehouse_Transfer
 {
