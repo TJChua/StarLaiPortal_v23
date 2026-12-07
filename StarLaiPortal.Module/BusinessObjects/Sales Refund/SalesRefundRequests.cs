@@ -1131,8 +1131,8 @@ namespace StarLaiPortal.Module.BusinessObjects.Sales_Refund
                 var collection = GetCollection<SalesRefundReqDetails>(
                     nameof(SalesRefundReqDetails));
 
-                collection.CollectionChanged -= Details_CollectionChanged;
-                collection.CollectionChanged += Details_CollectionChanged;
+                collection.ListChanged -= Details_ListChanged;
+                collection.ListChanged += Details_ListChanged;
 
                 return collection;
             }
@@ -1215,7 +1215,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Sales_Refund
         }
 
         // Start ver 1.0.34
-        private void Details_CollectionChanged(object sender, XPCollectionChangedEventArgs e)
+        private void Details_ListChanged(object sender, ListChangedEventArgs e)
         {
             RecalculateTotals();
         }

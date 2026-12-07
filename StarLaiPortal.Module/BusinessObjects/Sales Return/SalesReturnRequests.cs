@@ -1969,8 +1969,8 @@ namespace StarLaiPortal.Module.BusinessObjects.Sales_Return
                 var collection = GetCollection<SalesReturnRequestDetails>(
                     nameof(SalesReturnRequestDetails));
 
-                collection.CollectionChanged -= Details_CollectionChanged;
-                collection.CollectionChanged += Details_CollectionChanged;
+                collection.ListChanged -= Details_ListChanged;
+                collection.ListChanged += Details_ListChanged;
 
                 return collection;
             }
@@ -2062,7 +2062,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Sales_Return
         }
 
         // Start ver 1.0.34
-        private void Details_CollectionChanged(object sender, XPCollectionChangedEventArgs e)
+        private void Details_ListChanged(object sender, ListChangedEventArgs e)
         {
             RecalculateTotals();
         }
@@ -2070,7 +2070,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Sales_Return
         public void RecalculateTotals()
         {
             Total = SalesReturnRequestDetails.Sum(x => x.Total);
-            TotalQty = SalesReturnRequestDetails.Sum(x => x.Quantity);
+            TotalQty = SalesReturnRequestDetails.Sum(x => x.RtnQuantity);
         }
         // End ver 1.0.34
     }
