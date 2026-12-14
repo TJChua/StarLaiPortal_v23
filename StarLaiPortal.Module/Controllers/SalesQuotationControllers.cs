@@ -2362,6 +2362,14 @@ namespace StarLaiPortal.Module.Controllers
             }
             // End ver 1.0.26
 
+            // Start ver 1.0.34
+            if (selectedObject.Customer.U_blockSales == "Y")
+            {
+                showMsg("Failed", "Not allow to submit due to customer blocked to order.", InformationType.Error);
+                return;
+            }
+            // End ver 1.0.34
+
             if (selectedObject.IsValid == false)
             {
                 if (selectedObject.IsValid1 == true)
