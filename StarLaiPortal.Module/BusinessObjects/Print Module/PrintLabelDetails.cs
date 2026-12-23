@@ -205,7 +205,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Print_Module
         private vwCountry _MadeIn;
         [NoForeignKey]
         [XafDisplayName("Made In")]
-        [Index(23), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(false)]
+        [Index(23), VisibleInDetailView(true), VisibleInListView(false), VisibleInLookupListView(false)]
         public vwCountry MadeIn
         {
             get { return _MadeIn; }
@@ -218,7 +218,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Print_Module
         private vwImporter _ImportBy;
         [NoForeignKey]
         [XafDisplayName("Import By")]
-        [Index(25), VisibleInDetailView(true), VisibleInListView(true), VisibleInLookupListView(false)]
+        [Index(25), VisibleInDetailView(true), VisibleInListView(false), VisibleInLookupListView(false)]
         public vwImporter ImportBy
         {
             get { return _ImportBy; }

@@ -24,7 +24,7 @@ namespace StarLaiPortal.Module.BusinessObjects.Item_Inquiry
     [Appearance("UnlinkDoc", AppearanceItemType = "Action", TargetItems = "Unlink", Context = "ListView", Visibility = DevExpress.ExpressApp.Editors.ViewItemVisibility.Hide)]
     [Appearance("HideExport", AppearanceItemType.Action, "True", TargetItems = "Export", Visibility = DevExpress.ExpressApp.Editors.ViewItemVisibility.Hide, Context = "Any")]
 
-    [XafDisplayName("Item Inquiry W/O Details")]
+    [XafDisplayName("Item Inquiry W/O Price Details")]
     public class ItemInquiryWOPriceDetails : XPObject
     {
         public ItemInquiryWOPriceDetails(Session session)

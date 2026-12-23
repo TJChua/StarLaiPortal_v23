@@ -3652,27 +3652,31 @@
     <DetailView Id="PrintLabel_DetailView">
       <Items>
         <ActionContainerViewItem Id="AddPrintItem" ActionContainer="ListView" Caption="AddPrintItem" Orientation="Horizontal" IsNewNode="True" />
+        <PropertyEditor Id="ImportBy" LookupEditorMode="AllItems" />
+        <PropertyEditor Id="MadeIn" LookupEditorMode="AllItems" />
         <PropertyEditor Id="Remarks" MaxLength="100" RowCount="0" />
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" RelativeSize="29.272727272727273" Caption="SimpleEditors">
-            <LayoutGroup Id="Auto25eb87c5-ff28-44ba-9c09-e594cd2b492e" ShowCaption="False" Caption="Auto25eb87c5-ff28-44ba-9c09-e594cd2b492e(6)" Direction="Horizontal" Index="0" RelativeSize="75.776397515527947" IsNewNode="True">
-              <LayoutGroup Id="PrintLabel_col1" ShowCaption="False" Index="0" RelativeSize="49.178532311062433" Caption="Item Code" IsNewNode="True">
-                <LayoutItem Id="LabelType" ViewItem="LabelType" Index="0" RelativeSize="29.508196721311474" IsNewNode="True" />
-                <LayoutItem Id="ItemCode" ViewItem="ItemCode" Index="1" RelativeSize="21.311475409836067" IsNewNode="True" />
-                <LayoutItem Id="ItemQuantity" ViewItem="ItemQuantity" Index="2" RelativeSize="49.180327868852459" IsNewNode="True" />
+          <LayoutGroup Id="SimpleEditors" RelativeSize="29.575163398692812" Caption="SimpleEditors">
+            <LayoutGroup Id="Auto25eb87c5-ff28-44ba-9c09-e594cd2b492e" ShowCaption="False" Caption="Auto25eb87c5-ff28-44ba-9c09-e594cd2b492e(6)" Direction="Horizontal" Index="0" RelativeSize="79.55801104972376" IsNewNode="True">
+              <LayoutGroup Id="PrintLabel_col1" ShowCaption="False" Index="0" RelativeSize="49.049881235154395" Caption="Item Code" IsNewNode="True">
+                <LayoutItem Id="LabelType" ViewItem="LabelType" Index="0" RelativeSize="23.611111111111111" IsNewNode="True" />
+                <LayoutItem Id="ItemCode" ViewItem="ItemCode" Index="1" RelativeSize="18.055555555555557" IsNewNode="True" />
+                <LayoutItem Id="ItemQuantity" ViewItem="ItemQuantity" Index="2" RelativeSize="18.055555555555557" IsNewNode="True" />
+                <LayoutItem Id="MadeIn" ViewItem="MadeIn" Index="3" RelativeSize="18.055555555555557" IsNewNode="True" />
+                <LayoutItem Id="ImportBy" ViewItem="ImportBy" Index="4" RelativeSize="22.222222222222221" IsNewNode="True" />
               </LayoutGroup>
-              <LayoutGroup Id="PrintLabel_col2" ShowCaption="False" Direction="Vertical" Index="1" RelativeSize="50.821467688937567" IsNewNode="True">
+              <LayoutGroup Id="PrintLabel_col2" ShowCaption="False" Direction="Vertical" Index="1" RelativeSize="50.950118764845605" IsNewNode="True">
                 <LayoutGroup Id="Auto23765014-1d7a-461e-abcb-82e71556ce30" ShowCaption="False" Caption="Auto23765014-1d7a-461e-abcb-82e71556ce30(8)" Index="0" RelativeSize="100" IsNewNode="True">
-                  <LayoutItem Id="Doctype" ViewItem="Doctype" Index="0" RelativeSize="29.508196721311474" IsNewNode="True" />
-                  <LayoutItem Id="DocNum" ViewItem="DocNum" Index="1" RelativeSize="21.311475409836067" IsNewNode="True" />
-                  <LayoutItem Id="Remarks" ViewItem="Remarks" Index="2" RelativeSize="21.311475409836067" IsNewNode="True" />
-                  <LayoutItem Id="Reprint" ViewItem="Reprint" Index="3" RelativeSize="27.868852459016395" IsNewNode="True" />
+                  <LayoutItem Id="Doctype" ViewItem="Doctype" Index="0" RelativeSize="23.611111111111111" IsNewNode="True" />
+                  <LayoutItem Id="DocNum" ViewItem="DocNum" Index="1" RelativeSize="18.055555555555557" IsNewNode="True" />
+                  <LayoutItem Id="Remarks" ViewItem="Remarks" Index="2" RelativeSize="18.055555555555557" IsNewNode="True" />
+                  <LayoutItem Id="Reprint" ViewItem="Reprint" Index="3" RelativeSize="40.277777777777779" IsNewNode="True" />
                 </LayoutGroup>
               </LayoutGroup>
             </LayoutGroup>
-            <LayoutItem Id="AddPrintItem" ViewItem="AddPrintItem" Index="1" RelativeSize="24.22360248447205" IsNewNode="True" />
+            <LayoutItem Id="AddPrintItem" ViewItem="AddPrintItem" Index="1" RelativeSize="20.441988950276244" IsNewNode="True" />
             <LayoutGroup Id="PrintLabel" RelativeSize="59.302325581395351" Index="1" Removed="True">
               <LayoutGroup Id="PrintLabel_col1" RelativeSize="49.824150058616645" Caption="PrintLabel_col1">
                 <LayoutItem Id="ItemCode" ViewItem="ItemCode" Index="0" RelativeSize="100" IsNewNode="True" />
@@ -3691,7 +3695,7 @@
               </LayoutGroup>
             </LayoutGroup>
           </LayoutGroup>
-          <LayoutGroup Id="PrintLabelDetails_Group" Direction="Vertical" RelativeSize="70.727272727272734">
+          <LayoutGroup Id="PrintLabelDetails_Group" Direction="Vertical" RelativeSize="70.424836601307192">
             <LayoutItem Id="PrintLabelDetails" RelativeSize="100" />
           </LayoutGroup>
         </LayoutGroup>

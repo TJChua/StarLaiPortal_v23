@@ -15,6 +15,7 @@ using System.Linq;
 using System.Text;
 
 // 2023-07-20 - enhance print label docnumber to selection - ver 1.0.6 (UAT)
+// 2026-12-24 - Add Importby and Made in - ver 1.0.35
 
 namespace StarLaiPortal.Module.BusinessObjects.Print_Module
 {
@@ -208,6 +209,34 @@ namespace StarLaiPortal.Module.BusinessObjects.Print_Module
                 SetPropertyValue("BatchNumber", ref _BatchNumber, value);
             }
         }
+
+        // Start ver 1.0.35
+        private vwCountry _MadeIn;
+        [NoForeignKey]
+        [XafDisplayName("Made In")]
+        [Index(25), VisibleInDetailView(true), VisibleInListView(false), VisibleInLookupListView(false)]
+        public vwCountry MadeIn
+        {
+            get { return _MadeIn; }
+            set
+            {
+                SetPropertyValue("MadeIn", ref _MadeIn, value);
+            }
+        }
+
+        private vwImporter _ImportBy;
+        [NoForeignKey]
+        [XafDisplayName("Import By")]
+        [Index(28), VisibleInDetailView(true), VisibleInListView(false), VisibleInLookupListView(false)]
+        public vwImporter ImportBy
+        {
+            get { return _ImportBy; }
+            set
+            {
+                SetPropertyValue("ImportBy", ref _ImportBy, value);
+            }
+        }
+        // End ver 1.0.35
 
         [Association("PrintLabel-PrintLabelDetails")]
         [XafDisplayName("Items")]
