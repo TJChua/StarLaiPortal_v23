@@ -48,6 +48,8 @@ using System.Web.UI.WebControls;
 // 2026-08-10 - add new container setup - ver 1.0.31
 // 2026-09-07 - add sales order detail inquiry SP - ver 1.0.32
 // 2026-11-04 - add new EMC inquiry - ver 1.0.34
+// 2026-12-23 - add item inquiry without price - ver 1.0.35
+
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -776,6 +778,50 @@ namespace StarLaiPortal.Module.Controllers
                 e.Handled = true;
             }
             // End ver 1.0.34
+
+            // Start ver 1.0.35
+            if (e.ActionArguments.SelectedChoiceActionItem.Id == "ItemInquiryWOPrice_ListView")
+            {
+                IObjectSpace objectSpace = Application.CreateObjectSpace();
+                ItemInquiryWOPrice newiteminquirywoprice = objectSpace.CreateObject<ItemInquiryWOPrice>();
+
+                DetailView detailView = Application.CreateDetailView(objectSpace, "ItemInquiryWOPrice_DetailView", true, newiteminquirywoprice);
+                detailView.ViewEditMode = DevExpress.ExpressApp.Editors.ViewEditMode.Edit;
+
+                ItemInquiryDefault defaultdata = objectSpace.FindObject<ItemInquiryDefault>(CriteriaOperator.Parse("DocType = ? and IsActive= ?",
+                 DocTypeList.Reports, "True"));
+
+                if (defaultdata != null)
+                {
+                    if (defaultdata.Stock1 != null)
+                    {
+                        ((ItemInquiryWOPrice)detailView.CurrentObject).Stock1 = ((ItemInquiryWOPrice)detailView.CurrentObject).Session.GetObjectByKey<vwWarehouse>
+                            (defaultdata.Stock1.WarehouseCode);
+                    }
+                    if (defaultdata.Stock2 != null)
+                    {
+                        ((ItemInquiryWOPrice)detailView.CurrentObject).Stock2 = ((ItemInquiryWOPrice)detailView.CurrentObject).Session.GetObjectByKey<vwWarehouse>
+                            (defaultdata.Stock2.WarehouseCode);
+                    }
+                    if (defaultdata.Stock3 != null)
+                    {
+                        ((ItemInquiryWOPrice)detailView.CurrentObject).Stock3 = ((ItemInquiryWOPrice)detailView.CurrentObject).Session.GetObjectByKey<vwWarehouse>
+                            (defaultdata.Stock3.WarehouseCode);
+                    }
+                    if (defaultdata.Stock4 != null)
+                    {
+                        ((ItemInquiryWOPrice)detailView.CurrentObject).Stock4 = ((ItemInquiryWOPrice)detailView.CurrentObject).Session.GetObjectByKey<vwWarehouse>
+                            (defaultdata.Stock4.WarehouseCode);
+                    }
+                }
+
+                objectSpace.CommitChanges();
+                objectSpace.Refresh();
+
+                e.ActionArguments.ShowViewParameters.CreatedView = detailView;
+                e.Handled = true;
+            }
+            // End ver 1.0.35
 
             // Start ver 1.0.15
             if (DateTime.Now.Minute.ToString("00").Substring(1, 1) == "0" ||

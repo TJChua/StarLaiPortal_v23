@@ -407,12 +407,14 @@
           <Item Id="StockMovement_ListView" Index="4" Visible="True" />
           <Item Id="StockReorderingReport_ListView" Visible="False" Index="5" />
           <Item Id="ItemInquiry_ListView_Report" Caption="Item Inquiry" Index="6" ViewId="ItemInquiry_ListView_Report" Visible="True" IsNewNode="True" />
-          <Item Id="vwInquiryCurrentARAging_ListView" Index="7" Visible="True" />
-          <Item Id="vwInquiryCustomer_ListView" Index="8" Visible="True" />
-          <Item Id="vwInquiryOrderTemplateMapping_ListView" Index="9" Visible="True" />
-          <Item Id="GlobalItemInquiry_ListView" Visible="True" />
-          <Item Id="vwInquiryBusinessPartner_ListView" Visible="True" />
-          <Item Id="vwInquiryStockBalanceTransfer_ListView" Visible="True" />
+          <Item Id="GlobalItemInquiry_ListView" Visible="True" Index="7" />
+          <Item Id="ItemInquiryWOPrice_ListView" Index="8" />
+          <Item Id="vwInquiryCurrentARAging_ListView" Index="9" Visible="True" />
+          <Item Id="vwInquiryCustomer_ListView" Index="10" Visible="True" />
+          <Item Id="vwInquiryOrderTemplateMapping_ListView" Index="11" Visible="True" />
+          <Item Id="vwInquiryBusinessPartner_ListView" Visible="True" Index="12" />
+          <Item Id="ItemBinInquiry_ListView" Index="13" />
+          <Item Id="vwInquiryStockBalanceTransfer_ListView" Visible="True" Index="14" />
           <Item Id="vwInquiryStockPendingPost_ListView" Visible="True" />
         </Items>
       </Item>
@@ -2159,30 +2161,45 @@
       </Items>
       <Layout>
         <LayoutGroup Id="Main" RelativeSize="100">
-          <LayoutGroup Id="SimpleEditors" Direction="Vertical" RelativeSize="15.889830508474576">
-            <LayoutGroup Id="GlobalItemInquiry_col1" ShowCaption="False" Index="0" RelativeSize="100" Caption="GlobalItemInquiry_col1" IsNewNode="True">
-              <LayoutGroup Id="Autoac60697e-857d-4a1b-888e-37d0a96df130" ShowCaption="False" Caption="Autoac60697e-857d-4a1b-888e-37d0a96df130(4)" Direction="Horizontal" Index="0" RelativeSize="100" IsNewNode="True">
-                <LayoutGroup Id="Auto22b58a46-f5be-47ac-af53-854551d146ac" ShowCaption="False" Caption="Auto22b58a46-f5be-47ac-af53-854551d146ac(5)" Index="0" RelativeSize="99.267015706806276" IsNewNode="True">
-                  <LayoutGroup Id="Autoa7faac9c-a57e-4a96-b8c1-d77936891084" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="54.666666666666664" IsNewNode="True">
-                    <LayoutItem Id="Search" ViewItem="Search" Index="0" RelativeSize="25.632911392405063" IsNewNode="True" />
-                    <LayoutItem Id="Item1" Index="1" RelativeSize="50.738396624472571" IsNewNode="True" />
-                    <LayoutItem Id="GlobalButton" ViewItem="GlobalButton" Index="2" RelativeSize="23.628691983122362" IsNewNode="True" />
-                  </LayoutGroup>
-                  <LayoutGroup Id="Auto17b0d114-70ee-472f-8baa-112cc8250d32" ShowCaption="False" Caption="" Direction="Horizontal" Index="1" RelativeSize="45.333333333333336" IsNewNode="True">
-                    <LayoutItem Id="OldCode" ViewItem="OldCode" Index="0" RelativeSize="25.632911392405063" IsNewNode="True" />
-                    <LayoutItem Id="CatalogNumber" ViewItem="CatalogNumber" Index="1" RelativeSize="22.9957805907173" IsNewNode="True" />
-                    <LayoutItem Id="Exclude" ViewItem="Exclude" Index="2" RelativeSize="27.742616033755276" IsNewNode="True" />
-                    <LayoutItem Id="Method" ViewItem="Method" Index="3" RelativeSize="23.628691983122362" IsNewNode="True" />
-                  </LayoutGroup>
-                </LayoutGroup>
-                <LayoutGroup Id="Auto5dcd21d7-cb6d-48c6-b138-c8f57cbb4977" ShowCaption="False" Caption="Auto5dcd21d7-cb6d-48c6-b138-c8f57cbb4977(8)" Index="1" RelativeSize="0.73298429319371727" IsNewNode="True">
-                  <LayoutGroup Id="Auto030e1efc-89dc-4d58-8652-6cad275f54ef" ShowCaption="False" Caption="Auto030e1efc-89dc-4d58-8652-6cad275f54ef(9)" Direction="Horizontal" Index="0" RelativeSize="100" IsNewNode="True" />
-                </LayoutGroup>
+          <LayoutGroup Id="SimpleEditors" RelativeSize="12.581699346405228">
+            <LayoutGroup Id="GlobalItemInquiry_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutGroup Id="Auto25f63d9f-8d4a-4346-8c12-b281106b244d" ShowCaption="False" Caption="Auto25f63d9f-8d4a-4346-8c12-b281106b244d(5)" Direction="Horizontal" Index="0" RelativeSize="54.545454545454547" IsNewNode="True">
+                <LayoutItem Id="Search" ViewItem="Search" Index="0" RelativeSize="25.47846889952153" IsNewNode="True" />
+                <LayoutItem Id="Item1" Index="1" RelativeSize="61.483253588516746" IsNewNode="True" />
+                <LayoutItem Id="GlobalButton" ViewItem="GlobalButton" Index="2" RelativeSize="13.038277511961722" IsNewNode="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="Autof41beaa0-682a-484d-becf-20b2b9ad0e7d" ShowCaption="False" Caption="Autof41beaa0-682a-484d-becf-20b2b9ad0e7d(9)" Direction="Horizontal" Index="1" RelativeSize="45.454545454545453" IsNewNode="True">
+                <LayoutItem Id="OldCode" ViewItem="OldCode" Index="0" RelativeSize="25.47846889952153" IsNewNode="True" />
+                <LayoutItem Id="CatalogNumber" ViewItem="CatalogNumber" Index="1" RelativeSize="24.52153110047847" IsNewNode="True" />
+                <LayoutItem Id="Exclude" ViewItem="Exclude" Index="2" RelativeSize="24.52153110047847" IsNewNode="True" />
+                <LayoutItem Id="Method" ViewItem="Method" Index="3" RelativeSize="25.47846889952153" IsNewNode="True" />
               </LayoutGroup>
             </LayoutGroup>
-            <LayoutGroup Id="GlobalItemInquiry" Removed="True" />
+            <LayoutGroup Id="GlobalItemInquiry" RelativeSize="100" Direction="Vertical" Caption=" " Removed="True">
+              <LayoutGroup Id="GlobalItemInquiry_col1" RelativeSize="100" Caption="GlobalItemInquiry_col1">
+                <LayoutGroup Id="Auto25f63d9f-8d4a-4346-8c12-b281106b244d" ShowCaption="False" Caption="Auto25f63d9f-8d4a-4346-8c12-b281106b244d(5)" Direction="Horizontal" Index="0" RelativeSize="53.164556962025316" IsNewNode="True">
+                  <LayoutItem Id="Search" ViewItem="Search" Index="0" RelativeSize="25.429975429975428" IsNewNode="True" />
+                  <LayoutItem Id="Item1" Index="1" RelativeSize="61.17936117936118" IsNewNode="True" />
+                  <LayoutItem Id="GlobalButton" ViewItem="GlobalButton" Index="2" RelativeSize="13.390663390663391" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutGroup Id="Autof41beaa0-682a-484d-becf-20b2b9ad0e7d" ShowCaption="False" Caption="Autof41beaa0-682a-484d-becf-20b2b9ad0e7d(9)" Direction="Horizontal" Index="1" RelativeSize="46.835443037974684" IsNewNode="True">
+                  <LayoutItem Id="OldCode" ViewItem="OldCode" Index="0" RelativeSize="25.429975429975428" IsNewNode="True" />
+                  <LayoutItem Id="CatalogNumber" ViewItem="CatalogNumber" Index="1" RelativeSize="24.570024570024572" IsNewNode="True" />
+                  <LayoutItem Id="Exclude" ViewItem="Exclude" Index="2" RelativeSize="24.570024570024572" IsNewNode="True" />
+                  <LayoutItem Id="Method" ViewItem="Method" Index="3" RelativeSize="25.429975429975428" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutItem Id="Exclude" Removed="True" />
+                <LayoutItem Id="Method" RelativeSize="36.170212765957444" Removed="True" />
+                <LayoutItem Id="Search" RelativeSize="50" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="GlobalItemInquiry_col2" Caption="GlobalItemInquiry_col2" RelativeSize="14.05672009864365" Removed="True">
+                <LayoutItem Id="CatalogNumber" Index="0" RelativeSize="100" Removed="True" />
+                <LayoutItem Id="OldCode" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
           </LayoutGroup>
-          <LayoutGroup Id="GlobalItemInquiryDetails_Group" Direction="Vertical" RelativeSize="84.110169491525426">
+          <LayoutItem Id="GlobalItemInquiryDetails" ViewItem="GlobalItemInquiryDetails" Index="1" RelativeSize="87.41830065359477" IsNewNode="True" />
+          <LayoutGroup Id="GlobalItemInquiryDetails_Group" Direction="Vertical" RelativeSize="79.869067103109657" Removed="True">
             <LayoutItem Id="GlobalItemInquiryDetails" RelativeSize="100" />
           </LayoutGroup>
         </LayoutGroup>
@@ -2874,6 +2891,83 @@
         <ColumnInfo Id="OriginalCatalog" Width="138" />
       </Columns>
     </ListView>
+    <DetailView Id="ItemInquiryWOPrice_DetailView">
+      <Items>
+        <ActionContainerViewItem Id="Button" ActionContainer="ListView" Caption="Button" Orientation="Vertical" IsNewNode="True" />
+      </Items>
+      <Layout>
+        <LayoutGroup Id="Main" RelativeSize="100">
+          <LayoutGroup Id="SimpleEditors" RelativeSize="18.300653594771241">
+            <LayoutGroup Id="ItemInquiryWOPrice_col1" ShowCaption="False" Index="0" RelativeSize="100" IsNewNode="True">
+              <LayoutGroup Id="Auto1f9070f0-7b85-4ce6-8f58-02e85641518a" ShowCaption="False" Caption="Auto1f9070f0-7b85-4ce6-8f58-02e85641518a(5)" Direction="Horizontal" Index="0" RelativeSize="37.5" IsNewNode="True">
+                <LayoutItem Id="Search" ViewItem="Search" Index="0" RelativeSize="26.076555023923444" IsNewNode="True" />
+                <LayoutItem Id="Item1" Index="1" RelativeSize="60.885167464114829" IsNewNode="True" />
+                <LayoutItem Id="Button" ViewItem="Button" Index="2" RelativeSize="13.038277511961722" IsNewNode="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="Auto3d4c876b-04e5-4cd4-8a1a-9468e8d6adcc" ShowCaption="False" Caption="Auto3d4c876b-04e5-4cd4-8a1a-9468e8d6adcc(9)" Index="1" RelativeSize="62.5" IsNewNode="True">
+                <LayoutGroup Id="Autoed7f99f7-67ae-49c3-9037-3493a7baf363" ShowCaption="False" Caption="Autoed7f99f7-67ae-49c3-9037-3493a7baf363(10)" Direction="Horizontal" Index="0" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="OldCode" ViewItem="OldCode" Index="0" RelativeSize="26.076555023923444" IsNewNode="True" />
+                  <LayoutItem Id="CatalogNumber" ViewItem="CatalogNumber" Index="1" RelativeSize="23.923444976076556" IsNewNode="True" />
+                  <LayoutItem Id="Exclude" ViewItem="Exclude" Index="2" RelativeSize="24.401913875598087" IsNewNode="True" />
+                  <LayoutItem Id="Method" ViewItem="Method" Index="3" RelativeSize="25.598086124401913" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutGroup Id="Auto55ec5b8c-9c91-4809-8668-65131a407ab0" ShowCaption="False" Caption="Auto55ec5b8c-9c91-4809-8668-65131a407ab0(15)" Direction="Horizontal" Index="1" RelativeSize="50" IsNewNode="True">
+                  <LayoutItem Id="Stock1" ViewItem="Stock1" Index="0" RelativeSize="26.076555023923444" IsNewNode="True" />
+                  <LayoutItem Id="Stock2" ViewItem="Stock2" Index="1" RelativeSize="23.923444976076556" IsNewNode="True" />
+                  <LayoutItem Id="Stock3" ViewItem="Stock3" Index="2" RelativeSize="24.401913875598087" IsNewNode="True" />
+                  <LayoutItem Id="Stock4" ViewItem="Stock4" Index="3" RelativeSize="25.598086124401913" IsNewNode="True" />
+                </LayoutGroup>
+              </LayoutGroup>
+            </LayoutGroup>
+            <LayoutGroup Id="ItemInquiryWOPrice" RelativeSize="100" Direction="Vertical" Caption=" " Removed="True">
+              <LayoutGroup Id="ItemInquiryWOPrice_col1" RelativeSize="100" Caption="ItemInquiryWOPrice_col1">
+                <LayoutGroup Id="Auto1f9070f0-7b85-4ce6-8f58-02e85641518a" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="39.393939393939391" IsNewNode="True">
+                  <LayoutItem Id="Search" ViewItem="Search" Index="0" RelativeSize="26.017262638717632" IsNewNode="True" />
+                  <LayoutItem Id="Item1" Index="1" RelativeSize="58.569667077681878" IsNewNode="True" />
+                  <LayoutItem Id="Button" ViewItem="Button" Index="2" RelativeSize="15.413070283600494" IsNewNode="True" />
+                </LayoutGroup>
+                <LayoutGroup Id="Auto3d4c876b-04e5-4cd4-8a1a-9468e8d6adcc" ShowCaption="False" Caption="" Index="1" RelativeSize="60.606060606060609" IsNewNode="True">
+                  <LayoutGroup Id="Autoed7f99f7-67ae-49c3-9037-3493a7baf363" ShowCaption="False" Caption="" Direction="Horizontal" Index="0" RelativeSize="43.333333333333336" IsNewNode="True">
+                    <LayoutItem Id="OldCode" ViewItem="OldCode" Index="0" RelativeSize="26.017262638717632" IsNewNode="True" />
+                    <LayoutItem Id="CatalogNumber" ViewItem="CatalogNumber" Index="1" RelativeSize="24.044389642416771" IsNewNode="True" />
+                    <LayoutItem Id="Exclude" ViewItem="Exclude" Index="2" RelativeSize="24.414303329223181" IsNewNode="True" />
+                    <LayoutItem Id="Method" ViewItem="Method" Index="3" RelativeSize="25.524044389642416" IsNewNode="True" />
+                  </LayoutGroup>
+                  <LayoutGroup Id="Auto55ec5b8c-9c91-4809-8668-65131a407ab0" ShowCaption="False" Caption="" Direction="Horizontal" Index="1" RelativeSize="56.666666666666664" IsNewNode="True">
+                    <LayoutItem Id="Stock1" ViewItem="Stock1" Index="0" RelativeSize="26.017262638717632" IsNewNode="True" />
+                    <LayoutItem Id="Stock2" ViewItem="Stock2" Index="1" RelativeSize="24.044389642416771" IsNewNode="True" />
+                    <LayoutItem Id="Stock3" ViewItem="Stock3" Index="2" RelativeSize="24.414303329223181" IsNewNode="True" />
+                    <LayoutItem Id="Stock4" ViewItem="Stock4" Index="3" RelativeSize="25.524044389642416" IsNewNode="True" />
+                  </LayoutGroup>
+                </LayoutGroup>
+                <LayoutItem Id="Stock1" RelativeSize="21.666666666666668" Index="2" Removed="True" />
+                <LayoutItem Id="Stock2" RelativeSize="28.333333333333332" Index="3" Removed="True" />
+                <LayoutItem Id="Cart" RelativeSize="17.80821917808219" Removed="True" />
+                <LayoutItem Id="Exclude" Removed="True" />
+                <LayoutItem Id="Search" RelativeSize="36.170212765957444" Removed="True" />
+              </LayoutGroup>
+              <LayoutGroup Id="ItemInquiryWOPrice_col2" RelativeSize="0.73982737361282369" Caption="ItemInquiryWOPrice_col2" Removed="True">
+                <LayoutItem Id="Stock4" RelativeSize="100" Index="0" Removed="True" />
+                <LayoutItem Id="CatalogNumber" Index="3" RelativeSize="28.333333333333332" Removed="True" />
+                <LayoutItem Id="Method" RelativeSize="50" Removed="True" />
+                <LayoutItem Id="OldCode" Removed="True" />
+                <LayoutItem Id="Stock3" RelativeSize="36.170212765957444" Removed="True" />
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+          <LayoutItem Id="ItemInquiryWOPriceDetails" ViewItem="ItemInquiryWOPriceDetails" Index="1" RelativeSize="81.699346405228752" IsNewNode="True" />
+          <LayoutGroup Id="ItemInquiryWOPriceDetails_Group" Direction="Vertical" RelativeSize="81.699346405228752" Removed="True">
+            <LayoutItem Id="ItemInquiryWOPriceDetails" RelativeSize="100" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <ListView Id="ItemInquiryWOPrice_ItemInquiryWOPriceDetails_ListView">
+      <Columns>
+        <ColumnInfo Id="ItemCode" SortIndex="-1" SortOrder="None" />
+      </Columns>
+    </ListView>
+    <DetailView Id="ItemInquiryWOPriceDetails_DetailView" AllowEdit="False" />
     <ListView Id="Load_AuditTrail_ListView" AllowDelete="False" AllowLink="False" AllowNew="False">
       <Columns>
         <ColumnInfo Id="PropertyName" Index="-1" />

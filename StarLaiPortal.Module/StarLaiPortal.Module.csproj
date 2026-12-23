@@ -214,6 +214,8 @@
     <Compile Include="BusinessObjects\Item Inquiry\GlobalItemInquiryDetails.cs" />
     <Compile Include="BusinessObjects\Item Inquiry\ItemInquiry.cs" />
     <Compile Include="BusinessObjects\Item Inquiry\ItemInquiryDetails.cs" />
+    <Compile Include="BusinessObjects\Item Inquiry\ItemInquiryWOPrice.cs" />
+    <Compile Include="BusinessObjects\Item Inquiry\ItemInquiryWOPriceDetails.cs" />
     <Compile Include="BusinessObjects\Load\Load.cs" />
     <Compile Include="BusinessObjects\Load\LoadDetails.cs" />
     <Compile Include="BusinessObjects\Load\LoadDocTrail.cs" />
@@ -1281,6 +1283,18 @@
   </ItemGroup>
   <ItemGroup>
     <None Include="UnusableNodes78.xml">
+      <DependentUpon>Model.DesignedDiffs.xafml</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="UnusableNodes79.xml">
+      <DependentUpon>Model.DesignedDiffs.xafml</DependentUpon>
+      <SubType>Designer</SubType>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="UnusableNodes80.xml">
       <DependentUpon>Model.DesignedDiffs.xafml</DependentUpon>
       <SubType>Designer</SubType>
     </None>

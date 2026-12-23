@@ -37,6 +37,7 @@
             this.AddToCartSimple = new DevExpress.ExpressApp.Actions.SimpleAction(this.components);
             this.ViewOrderStatus = new DevExpress.ExpressApp.Actions.PopupWindowShowAction(this.components);
             this.GlobalSearch_ItemInquiry = new DevExpress.ExpressApp.Actions.SimpleAction(this.components);
+            this.Search_ItemInquiryWOPrice = new DevExpress.ExpressApp.Actions.SimpleAction(this.components);
             // 
             // Search_ItemInquiry
             // 
@@ -115,6 +116,15 @@
             this.GlobalSearch_ItemInquiry.ToolTip = null;
             this.GlobalSearch_ItemInquiry.Execute += new DevExpress.ExpressApp.Actions.SimpleActionExecuteEventHandler(this.GlobalSearch_ItemInquiry_Execute);
             // 
+            // Search_ItemInquiryWOPrice
+            // 
+            this.Search_ItemInquiryWOPrice.Caption = "Search";
+            this.Search_ItemInquiryWOPrice.Category = "ListView";
+            this.Search_ItemInquiryWOPrice.ConfirmationMessage = null;
+            this.Search_ItemInquiryWOPrice.Id = "Search_ItemInquiryWOPrice";
+            this.Search_ItemInquiryWOPrice.ToolTip = null;
+            this.Search_ItemInquiryWOPrice.Execute += new DevExpress.ExpressApp.Actions.SimpleActionExecuteEventHandler(this.Search_ItemInquiryWOPrice_Execute);
+            // 
             // ItemInquiryControllers
             // 
             this.Actions.Add(this.Search_ItemInquiry);
@@ -125,6 +135,7 @@
             this.Actions.Add(this.AddToCartSimple);
             this.Actions.Add(this.ViewOrderStatus);
             this.Actions.Add(this.GlobalSearch_ItemInquiry);
+            this.Actions.Add(this.Search_ItemInquiryWOPrice);
 
         }
 
@@ -138,5 +149,6 @@
         private DevExpress.ExpressApp.Actions.SimpleAction AddToCartSimple;
         private DevExpress.ExpressApp.Actions.PopupWindowShowAction ViewOrderStatus;
         private DevExpress.ExpressApp.Actions.SimpleAction GlobalSearch_ItemInquiry;
+        private DevExpress.ExpressApp.Actions.SimpleAction Search_ItemInquiryWOPrice;
     }
 }

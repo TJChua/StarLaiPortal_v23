@@ -48,6 +48,7 @@ using System.Web;
 // 2025-06-26 - Add check performance feature - ver 1.0.23
 // 2025-06-30 - Not allow search with no keyword - ver 1.0.23
 // 2026-06-29 - Sales History add preview option - ver 1.0.30
+// 2026-12-23 - Add item inquiry without price - ver 1.0.35
 
 namespace StarLaiPortal.Module.Controllers
 {
@@ -78,6 +79,9 @@ namespace StarLaiPortal.Module.Controllers
             // Start ver 1.0.22
             this.GlobalSearch_ItemInquiry.Active.SetItemValue("Enabled", false);
             // End ver 1.0.22
+            // Start ver 1.0.35
+            this.Search_ItemInquiryWOPrice.Active.SetItemValue("Enabled", false);
+            // End ver 1.0.35
 
             if (typeof(ItemInquiry).IsAssignableFrom(View.ObjectTypeInfo.Type))
             {
@@ -135,6 +139,26 @@ namespace StarLaiPortal.Module.Controllers
                 }
             }
             // End ver 1.0.22
+
+            // Start ver 1.0.35
+            if (typeof(ItemInquiryWOPrice).IsAssignableFrom(View.ObjectTypeInfo.Type))
+            {
+                if (View.ObjectTypeInfo.Type == typeof(ItemInquiryWOPrice))
+                {
+                    this.Search_ItemInquiryWOPrice.Active.SetItemValue("Enabled", true);
+                    this.Search_ItemInquiryWOPrice.ActionMeaning = ActionMeaning.Accept;
+                }
+            }
+
+            if (typeof(ItemInquiryWOPriceDetails).IsAssignableFrom(View.ObjectTypeInfo.Type))
+            {
+                if (View.ObjectTypeInfo.Type == typeof(ItemInquiryWOPriceDetails))
+                {
+                    this.ViewItemPicture.Active.SetItemValue("Enabled", true);
+                    this.ViewItemPicture.SelectionDependencyType = DevExpress.ExpressApp.Actions.SelectionDependencyType.RequireSingleObject;
+                }
+            }
+            // End ver 1.0.35
         }
         protected override void OnViewControlsCreated()
         {
@@ -934,6 +958,35 @@ namespace StarLaiPortal.Module.Controllers
                 // End ver 1.0.23
             }
             // End ver 1.0.22
+
+            // Start ver 1.0.35
+            if (View.ObjectTypeInfo.Type == typeof(ItemInquiryWOPriceDetails))
+            {
+                if (View.SelectedObjects.Count > 0)
+                {
+                    foreach (var selectedObject in View.SelectedObjects)
+                    {
+                        selectedHdr.Add((ItemInquiryWOPriceDetails)ObjectSpace.GetObject(selectedObject));
+                    }
+                }
+
+                foreach (ItemInquiryWOPriceDetails iteminquiry in selectedHdr)
+                {
+                    if (iteminquiry.PictureName != null)
+                    {
+                        string url = HttpContext.Current.Request.Url.Scheme + "://" + HttpContext.Current.Request.Url.Authority +
+                            ConfigurationManager.AppSettings.Get("ItemPicturePath").ToString() + iteminquiry.PictureName;
+                        var script = "window.open('" + url + "');";
+
+                        WebWindow.CurrentRequestWindow.RegisterStartupScript("DownloadFile", script);
+                    }
+                    else
+                    {
+                        showMsg("Error", "No picture file.", InformationType.Error);
+                    }
+                }
+            }
+            // End ver 1.0.35
         }
 
         // Start ver 1.0.7
@@ -1544,6 +1597,7 @@ namespace StarLaiPortal.Module.Controllers
                 showMsg("Fail", "Not allow enter multiple searching field.", InformationType.Error);
             }
         }
+
         // End ver 1.0.22
 
         //// Start ver 1.0.23
@@ -1694,5 +1748,104 @@ namespace StarLaiPortal.Module.Controllers
 
         //#endregion
         //// End ver 1.0.23
+        ///
+       
+        // Start ver 1.0.35 
+        private void Search_ItemInquiryWOPrice_Execute(object sender, SimpleActionExecuteEventArgs e)
+        {
+            string cardcode = "";
+            ItemInquiryWOPrice selectedObject = (ItemInquiryWOPrice)e.CurrentObject;
+
+            if (selectedObject.CardCode != null)
+            {
+                cardcode = selectedObject.CardCode.BPCode;
+            }
+
+            if (selectedObject.Search != null && selectedObject.OldCode == null && selectedObject.CatalogNumber == null ||
+                selectedObject.Search == null && selectedObject.OldCode != null && selectedObject.CatalogNumber == null ||
+                selectedObject.Search == null && selectedObject.OldCode == null && selectedObject.CatalogNumber != null ||
+                selectedObject.Search == null && selectedObject.OldCode == null && selectedObject.CatalogNumber == null)
+            {
+                if (selectedObject.Stock1 != null && selectedObject.Stock2 != null
+                    && selectedObject.Stock3 != null && selectedObject.Stock4 != null)
+                {
+                    if (selectedObject.Search != null)
+                    {
+                        if (!string.IsNullOrEmpty(selectedObject.Search.Trim(' ')))
+                        {
+                            XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                            SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetItemWithoutPrice", new OperandValue(selectedObject.Search),
+                                new OperandValue(selectedObject.Exclude),
+                                new OperandValue(selectedObject.Stock1.WarehouseCode), new OperandValue(selectedObject.Stock2.WarehouseCode),
+                                new OperandValue(selectedObject.Stock3.WarehouseCode), new OperandValue(selectedObject.Stock4.WarehouseCode),
+                                new OperandValue(selectedObject.Method), new OperandValue(cardcode), new OperandValue(selectedObject.Oid));
+
+                            persistentObjectSpace.Session.DropIdentityMap();
+                            persistentObjectSpace.Dispose();
+                        }
+                        else
+                        {
+                            genCon.showMsg("Fail", "Not allow to search without any keyword.", InformationType.Error);
+                            return;
+                        }
+                    }
+
+                    if (selectedObject.OldCode != null)
+                    {
+                        if (!string.IsNullOrEmpty(selectedObject.OldCode.Trim(' ')))
+                        {
+                            XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                            SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetItemOldCodeWithoutPrice", new OperandValue(selectedObject.OldCode),
+                                new OperandValue(selectedObject.Exclude),
+                                new OperandValue(selectedObject.Stock1.WarehouseCode), new OperandValue(selectedObject.Stock2.WarehouseCode),
+                                new OperandValue(selectedObject.Stock3.WarehouseCode), new OperandValue(selectedObject.Stock4.WarehouseCode),
+                                new OperandValue(selectedObject.Method), new OperandValue(cardcode), new OperandValue(selectedObject.Oid));
+
+                            persistentObjectSpace.Session.DropIdentityMap();
+                            persistentObjectSpace.Dispose();
+                        }
+                        else
+                        {
+                            genCon.showMsg("Fail", "Not allow to search without any keyword.", InformationType.Error);
+                            return;
+                        }
+                    }
+
+                    if (selectedObject.CatalogNumber != null)
+                    {
+                        if (!string.IsNullOrEmpty(selectedObject.CatalogNumber.Trim(' ')))
+                        {
+                            XPObjectSpace persistentObjectSpace = (XPObjectSpace)Application.CreateObjectSpace();
+                            SelectedData sprocData = persistentObjectSpace.Session.ExecuteSproc("sp_GetItemCatalogNumberWithoutPrice", new OperandValue(selectedObject.CatalogNumber),
+                                new OperandValue(selectedObject.Exclude),
+                                new OperandValue(selectedObject.Stock1.WarehouseCode), new OperandValue(selectedObject.Stock2.WarehouseCode),
+                                new OperandValue(selectedObject.Stock3.WarehouseCode), new OperandValue(selectedObject.Stock4.WarehouseCode),
+                                new OperandValue(selectedObject.Method), new OperandValue(cardcode), new OperandValue(selectedObject.Oid));
+
+                            persistentObjectSpace.Session.DropIdentityMap();
+                            persistentObjectSpace.Dispose();
+                        }
+                        else
+                        {
+                            genCon.showMsg("Fail", "Not allow to search without any keyword.", InformationType.Error);
+                            return;
+                        }
+                    }
+
+                    ObjectSpace.CommitChanges();
+                    ObjectSpace.Refresh();
+                    View.Refresh();
+                }
+                else
+                {
+                    showMsg("Fail", "Stock1/2 is empty.", InformationType.Error);
+                }
+            }
+            else
+            {
+                showMsg("Fail", "Not allow enter multiple searching field.", InformationType.Error);
+            }
+        }
+        // End ver 1.0.35
     }
 }

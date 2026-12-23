@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Application>
+  <Views Id="Views">
+    <DetailView Id="ItemInquiry_DetailView_Report">
+      <Layout Id="Layout">
+        <LayoutGroup Id="Main">
+          <LayoutGroup Id="Autobbf64865-516a-4878-aac6-eee1a0c2219b">
+            <LayoutItem Id="ViewSales" ViewItem="ViewSales" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="GlobalItemInquiry_DetailView">
+      <Layout Id="Layout">
+        <LayoutGroup Id="Main">
+          <LayoutGroup Id="SimpleEditors">
+            <LayoutGroup Id="GlobalItemInquiry_col1">
+              <LayoutGroup Id="Autoac60697e-857d-4a1b-888e-37d0a96df130">
+                <LayoutGroup Id="Auto22b58a46-f5be-47ac-af53-854551d146ac">
+                  <LayoutGroup Id="Auto17b0d114-70ee-472f-8baa-112cc8250d32">
+                    <LayoutGroup Id="Autob414e980-0a1e-469d-8fd0-1636c9bac9ca">
+                      <LayoutGroup Id="Auto7ce62f06-6d35-46a6-b1ef-f6c6574b8e3a">
+                        <LayoutGroup Id="Autoaa15adde-2ee8-4748-8e15-8c9591357430">
+                          <LayoutGroup Id="Autoa8f01943-349b-4077-bef1-7cbf4993753d">
+                            <LayoutGroup Id="Auto102077fc-d376-470b-83cd-55074bd56fad">
+                              <LayoutGroup Id="Autoe800afc3-2cf5-46dc-8e82-910950bdb6b2">
+                                <LayoutGroup Id="Autobee236b8-1c0a-44d5-bd71-1dee36ecd29e">
+                                  <LayoutItem Id="GlobalButton" ViewItem="Button" />
+                                </LayoutGroup>
+                              </LayoutGroup>
+                            </LayoutGroup>
+                          </LayoutGroup>
+                        </LayoutGroup>
+                      </LayoutGroup>
+                    </LayoutGroup>
+                  </LayoutGroup>
+                </LayoutGroup>
+              </LayoutGroup>
+            </LayoutGroup>
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+    <DetailView Id="ItemInquiry_DetailView">
+      <Layout Id="Layout">
+        <LayoutGroup Id="Main">
+          <LayoutGroup Id="Autobbf64865-516a-4878-aac6-eee1a0c2219b">
+            <LayoutItem Id="ViewSales" ViewItem="ViewSales" />
+          </LayoutGroup>
+        </LayoutGroup>
+      </Layout>
+    </DetailView>
+  </Views>
+</Application>
